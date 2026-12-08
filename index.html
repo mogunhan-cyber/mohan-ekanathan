@@ -55,6 +55,8 @@
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-40px;position:relative;z-index:2}
   .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 6px 20px rgba(11,37,64,.06)}
   .stat .n{font-size:1.9rem;font-weight:800;color:var(--navy)}
+  .stat .n.w{font-size:1.5rem}
+  @media (max-width:760px){.stat .n.w{font-size:1.2rem}}
   .stat .l{color:var(--muted);font-size:.9rem}
   @media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
 
@@ -166,10 +168,10 @@
 
 <div class="wrap">
   <div class="stats">
-    <div class="stat"><div class="n">25+</div><div class="l">Years in logistics &amp; supply chain</div></div>
-    <div class="stat"><div class="n">18</div><div class="l">Years in Oman oil &amp; gas logistics</div></div>
-    <div class="stat"><div class="n">40+</div><div class="l">PDO rigs supported by rig move planning tool</div></div>
-    <div class="stat"><div class="n">10+</div><div class="l">Freight forwarders &amp; service providers managed</div></div>
+    <div class="stat"><div class="n">25+</div><div class="l">Years in Logistics &amp; Supply Chain</div></div>
+    <div class="stat"><div class="n w">India · Oman</div><div class="l">7 years in India · 18 years in Oman</div></div>
+    <div class="stat"><div class="n w">Multimodal</div><div class="l">Air · Ocean · Road · Rail · Courier</div></div>
+    <div class="stat"><div class="n w">Global</div><div class="l">Leading multicultural teams and stakeholders worldwide</div></div>
   </div>
 
   <div class="pco">

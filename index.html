@@ -26,6 +26,9 @@
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
   nav .brand{color:#fff;font-weight:700;text-decoration:none;letter-spacing:.3px}
   nav .brand span{color:var(--amber)}
+  nav .brand .ws{display:none}
+  @media (max-width:900px){nav .brand .wl{display:none} nav .brand .ws{display:inline}}
+  .hname{color:#fff;font-weight:800;font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.05;margin:0 0 14px;letter-spacing:.2px}
   nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
   nav ul a{color:#cfd8e3;text-decoration:none;font-size:.95rem}
   nav ul a:hover{color:#fff}
@@ -163,7 +166,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top">Mohan <span>Ekanathan</span></a>
+    <a class="brand" href="#top"><span class="wl">Welcome! Cargo in motion. Decisions driven by data.</span><span class="ws">Welcome!</span></a>
     <ul>
       <li class="hide-sm"><a href="#about">About</a></li>
       <li><a href="#journey">Journey</a></li>
@@ -178,9 +181,10 @@
 <header id="top">
   <div class="wrap hero">
     <div class="hero-grid"><div>
+    <p class="hname">Mohan Ekanathan</p>
     <span class="eyebrow">Logistics &amp; Supply Chain Professional · CMILT · Certified Supply Chain Specialist</span>
     <h1>From Chennai Port to Oman's oil fields: 25 years of moving cargo safely and on time.</h1>
-    <p class="lead">Logistics and Supply Chain professional with 25 years of experience, from a 3PL provider and in-plant logistics in India to 4PL orchestration for major oil and gas in Oman. Today I lead cargo operations and control tower management at Bahwan Supply Chain, with expertise in international freight forwarding, transportation, project logistics, over-dimensional cargo (ODC), rig moves, driver performance and coaching, road safety, customer relationship management and data analytics.</p>
+    <p class="lead">My journey runs from a 3PL provider and in-plant logistics in India to 4PL orchestration for major oil and gas in Oman. Today I lead cargo operations and control tower management at Bahwan Supply Chain, with expertise in international freight forwarding, transportation, project logistics, over-dimensional cargo (ODC), rig moves, driver performance and coaching, road safety, customer relationship management and data analytics.</p>
     <div class="btns">
       <a class="btn primary" href="#journey">See my journey</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/mohanekanathan/" target="_blank" rel="noopener">Connect on LinkedIn</a>

@@ -136,6 +136,8 @@
   .gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
   .gal figure.wide{grid-column:span 2}
   .gal.g4{grid-template-columns:repeat(4,1fr)}
+  .gal.docs img{height:340px;object-fit:contain;background:#eef2f6}
+  @media (max-width:760px){.gal.docs{grid-template-columns:1fr}.gal.docs img{height:auto;max-height:520px}}
   @media (max-width:760px){.gal.g4{grid-template-columns:repeat(2,1fr)}}
   .gal img{width:100%;height:280px;object-fit:cover;display:block}
   .gal figure.wide img{height:280px}
@@ -267,8 +269,10 @@
 
   <section id="interior">
     <h2>The Interior Years</h2>
-    <p class="sub">Where my Oman story began: PDO concession areas in the interior, from 2008.</p>
-    <div class="gal g4">
+    <p class="sub">Where my Oman story began: rig moves and field logistics across PDO's interior, from 2008.</p>
+    <div class="gal">
+      <figure><img src="img/rig-move-1.jpg" alt="Mohan in front of a drilling rig being moved on a prime mover in the desert" loading="lazy"><figcaption><b>Rig move in the interior</b>Moving a drilling rig across PDO's concession area</figcaption></figure>
+      <figure><img src="img/rig-move-2.jpg" alt="Mohan with a drilling rig on the move behind him" loading="lazy" style="object-position:50% 30%"><figcaption><b>On the move</b>Rig move operations, Southern Oman</figcaption></figure>
       <figure><img src="img/logistics-nimr.jpg" alt="Mohan in blue DHL coveralls outside the Logistics Nimr building" loading="lazy" style="object-position:50% 60%"><figcaption><b>Logistics Nimr</b>Interior base, PDO contract</figcaption></figure>
       <figure><img src="img/field-vehicle.jpg" alt="Mohan beside a white field vehicle with beacon lights" loading="lazy" style="object-position:50% 30%"><figcaption><b>Field vehicle, ready to roll</b>Desert roads and journey management</figcaption></figure>
       <figure><img src="img/goal-zero.jpg" alt="Mohan next to a DHL Exel Supply Chain Goal Zero banner" loading="lazy" style="object-position:50% 30%"><figcaption><b>All roads lead to Goal Zero</b>Bahwan Exel safety culture</figcaption></figure>
@@ -373,11 +377,15 @@
     <p class="sub">Professional membership, certification and education.</p>
     <div class="creds">
       <div class="cred"><div class="badge">CILT</div><div><h3>CMILT, Chartered Member</h3><p>Chartered Institute of Logistics &amp; Transport</p></div></div>
-      <div class="cred"><div class="badge">DHL</div><div><h3>Certified Supply Chain Professional</h3><p>DP DHL</p></div></div>
+      <div class="cred"><div class="badge">DHL</div><div><h3>Certified Supply Chain Specialist</h3><p>DHL Supply Chain</p></div></div>
       <div class="cred"><div class="badge">BBA</div><div><h3>Bachelor of Business Administration</h3><p>Alagappa University, India</p></div></div>
       <div class="cred"><div class="badge">HSE</div><div><h3>Client training</h3><p>PDO: Journey Management, IVMS, SAP MM, HSE, First Aid. Shell: Power BI, HSE. BP: Compliance, MSDS.</p></div></div>
     </div>
-    <div class="proof" style="grid-template-columns:1fr;max-width:420px;margin-top:20px"><figure><img src="img/cilt-card.jpg" alt="CILT membership card, Mohan Ekanathan CMILT, LM-932" loading="lazy"><figcaption><b>CILT membership card</b>Mohan Ekanathan CMILT · Life Member LM-932</figcaption></figure></div>
+    <div class="gal docs" style="margin-top:20px">
+      <figure><a href="img/dhl-cscs-passport.jpg" target="_blank"><img src="img/dhl-cscs-passport.jpg" alt="DHL Supply Chain passport: Certified Supply Chain Specialist, Mohan Ekanathan" loading="lazy"></a><figcaption><b>DHL Certified Supply Chain Specialist</b>DHL Supply Chain passport</figcaption></figure>
+      <figure><a href="img/cilt-certificate.jpg" target="_blank"><img src="img/cilt-certificate.jpg" alt="CILT-India Life Member certificate, Mohan Ekanathan, 31 May 2018" loading="lazy"></a><figcaption><b>CILT-India Life Member</b>Elected 31 May 2018 · LM-932</figcaption></figure>
+      <figure><a href="img/cilt-card.jpg" target="_blank"><img src="img/cilt-card.jpg" alt="CILT membership card, Mohan Ekanathan CMILT, LM-932" loading="lazy"></a><figcaption><b>CILT membership card</b>Mohan Ekanathan CMILT · LM-932</figcaption></figure>
+    </div>
   </section>
 
   <div class="contact" id="contact">

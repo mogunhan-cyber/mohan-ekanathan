@@ -186,6 +186,11 @@
   .grid.g4x{grid-template-columns:repeat(4,1fr)}
   @media (max-width:1100px){.grid.g4x{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:560px){.grid.g4x{grid-template-columns:1fr}}
+  .proj .thumb{display:block;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line);background:#eef2f6}
+  .proj .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .3s}
+  .proj .thumb:hover img{transform:scale(1.03)}
+  .tools-intro{max-width:900px}
+  @media (min-width:1100px){.projects{grid-template-columns:repeat(3,1fr)}}
   .contact{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;border-radius:18px;padding:40px 32px;text-align:center;margin:64px 0}
   .contact h2{color:#fff}
   .contact p{color:#d7e0ea;max-width:560px;margin:0 auto 22px}
@@ -391,9 +396,10 @@
 
   <section id="projects">
     <h2>Tools I've Built</h2>
-    <p class="sub">Free, browser-based tools. They open on desktop or phone, with no sign-in.</p>
+    <p class="sub tools-intro">I build these tools to share what 25 years in logistics have taught me. Each one turns real operating experience, from ODC road moves and freight forwarding to container loading, into something practical that planners, students and teams can use, learn from and test decisions with. They are free, run in the browser on desktop or phone, and need no sign-in.</p>
     <div class="projects">
       <article class="proj">
+        <a class="thumb" href="https://mogunhan-cyber.github.io/odc-move-guide/" target="_blank" rel="noopener"><img src="img/tool-odc.jpg" alt="ODC Move Guide screenshot" loading="lazy"></a>
         <div class="top"><small>Guide + Training</small><h3>ODC Move Guide</h3></div>
         <div class="body">
           <p>An interactive guide to planning and running over-dimensional cargo road moves. It includes downloadable templates, a route clearance simulator, a walk-through of the move and a readiness training course with a PDF certificate.</p>
@@ -405,6 +411,7 @@
         </div>
       </article>
       <article class="proj">
+        <a class="thumb" href="https://mogunhan-cyber.github.io/iff-simulator/" target="_blank" rel="noopener"><img src="img/tool-iff.jpg" alt="International Freight Forwarding simulator screenshot" loading="lazy"></a>
         <div class="top"><small>Simulator</small><h3>International Freight Forwarding – Operations, Control Tower &amp; Decision Simulation</h3></div>
         <div class="body">
           <p>Simulates one month of door-to-door international freight into Tamil Nadu, India (courier, air, LCL, FCL and DG) through planning, transit, port, customs and delivery. It shows live control-tower alerts, bottlenecks and KPIs, with an exception management register and an Incoterms 2020 responsibility matrix for testing operational and commercial decisions.</p>
@@ -415,6 +422,7 @@
         </div>
       </article>
       <article class="proj">
+        <a class="thumb" href="https://mogunhan-cyber.github.io/container-stuffing-planner/" target="_blank" rel="noopener"><img src="img/tool-csp.jpg" alt="Shipment Decision and Container Stuffing Planner screenshot" loading="lazy"></a>
         <div class="top"><small>Planner · Quality tested</small><h3>Shipment Decision &amp; Container Stuffing Planner</h3></div>
         <div class="body">
           <p>Turns a packing list into an LCL or FCL decision, then a 3D container stuffing plan with a loading card and a lashing plan to the CTU Code. It covers standard and high-cube boxes, open tops and flat racks, asks you the key calls before planning, and exports PDF and PNG.</p>

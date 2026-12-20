@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HS Code Guide</title>
+<meta name="claude:search" content="An illustrated learning guide to the Harmonized System (HS) used in customs tariffs. A walking traveller moves left to right through 21 stops, opening one card for each HS Section in order of degree of manufacture, from live animals to works of art. Folded panels explain what an HS code is, a 21-section tree, how a six-digit code is built, reserved chapters, editions and sources, and how rules of origin use HS codes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F5EFE3,#1B1916);--card:light-dark(#FFFDF8,#26231F);--ink:light-dark(#2B2622,#EFE8DC);--mute:light-dark(#5E554C,#B9AFA2);--line:light-dark(#DDD3C3,#3D3832);--navy:light-dark(#1F3A5F,#9DB8DA);--navyfill:#1F3A5F;--chip:light-dark(#E3EAF2,#26364A);
+--hunt:#4F7D3A;--dig:#B7832F;--chem:#1F7A7A;--craft:#A65A3A;--metal:#4A6178;--cult:#6B4C7A;--nat:#8A8A8A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lexend,Inter,sans-serif;font-weight:500;line-height:1.15;margin:0}
+a{color:var(--navy)}
+.wrap{max-width:none;margin:0 auto;padding:0 clamp(16px,3vw,48px)}
+.pb p,.pb li,.cap{max-width:none}
+button{font:inherit;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--navy);background:transparent;color:var(--navy);cursor:pointer}
+button.pri{background:var(--navyfill);color:#F5EFE3;border-color:var(--navyfill)}
+button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--dig);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--navyfill);color:#F5EFE3;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:52px}
+.bars{display:flex;gap:2px}.bars i{width:5px;height:16px;display:block}
+.top b{font-family:Lexend,sans-serif;font-weight:500}
+.top nav{margin-left:auto;display:flex;gap:16px;font-size:14px}
+.top nav a{color:#D8E0EA;text-decoration:none;white-space:nowrap}@media(max-width:480px){.top b{display:none}.top nav{gap:12px}}
+.sub{font-size:13px;color:var(--mute);padding-top:6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+</style>
+<header class="top"><div class="wrap">
+<span class="bars" aria-hidden="true"><i style="background:var(--hunt)"></i><i style="background:var(--dig)"></i><i style="background:var(--chem)"></i><i style="background:var(--craft)"></i><i style="background:var(--metal)"></i><i style="background:var(--cult)"></i></span>
+<b>HS Code Guide</b>
+<nav><a href="https://mogunhan-cyber.github.io/mohan-ekanathan/">Home</a><a href="https://mogunhan-cyber.github.io/mohan-ekanathan/#projects">Other guides</a><a href="HS_Training_Mohan_Ekanathan.html">Test yourself</a></nav>
+</div></header>
+<div class="wrap sub">A learning guide to the Harmonized System · Last updated Dec 2026</div>
+
+<style>
+.heroband{background:light-dark(#EEF0F3,#1F1D1A);border-bottom:1px solid var(--line)}
+.hero2{display:grid;width:100%;grid-template-columns:minmax(220px,280px) minmax(0,1fr);gap:clamp(12px,2.5vw,32px);align-items:start;padding-top:12px;padding-bottom:12px}
+.author{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--navyfill);border-radius:10px;padding:10px 14px}
+.author .nm{font:600 19px Lexend,sans-serif;color:var(--navy);line-height:1.2}
+.wm-pn{font-size:.53em;font-weight:600;letter-spacing:1px;color:inherit;vertical-align:baseline}
+.author .rl{font-size:13px;color:var(--mute);margin:2px 0 4px}
+.author a{font-size:14px;font-weight:500;text-decoration:none;color:var(--navy)}
+.eyebrow{font:600 13px Inter,sans-serif;letter-spacing:.06em;color:light-dark(#B0521C,#E59A6A);margin:0 0 6px}
+.hero2 h1{font-size:clamp(22px,2.4vw,30px);color:var(--navy);max-width:none;margin:0 0 2px}
+.hsub{font:500 clamp(14px,1.3vw,17px)/1.3 Lexend,sans-serif;color:light-dark(#A65A3A,#E59A6A);margin:0 0 12px}
+.lead{font-size:17px;margin:0}
+.lead details{display:inline}.lead summary{display:inline;cursor:pointer;color:var(--navy);text-decoration:underline;font-weight:500}
+.lead details[open] summary{display:block;margin-bottom:8px}
+.story2{border-left:3px solid var(--line);padding:4px 0 4px 14px;margin:8px 0 0}
+.story2 p{margin:0 0 10px}
+.hrow{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:6px}
+.hrow button{min-height:36px;padding:0 12px;font-size:14px}
+.hrow .chips span{font-size:12px;padding:3px 9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;padding:4px 12px;border-radius:8px;background:var(--chip);color:var(--navy)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.story3{font-size:15px;line-height:1.55;max-width:none;max-height:4.65em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.story3.open{max-height:none;-webkit-mask-image:none;mask-image:none}
+.story3 p{margin:0 0 10px}
+.story3 .quote{font:500 16px Lexend,sans-serif;color:var(--navy);border-left:4px solid var(--craft);padding-left:12px}
+.story3 .sign{margin-top:14px;font-size:15px;color:var(--mute)}
+button.more{border:0;min-height:28px;padding:0;text-decoration:underline;font-weight:500;color:var(--navy);background:none}
+@media(max-width:760px){.hero2{grid-template-columns:1fr}}
+</style>
+<section class="heroband"><div class="wrap hero2">
+<aside class="author">
+<div class="nm">Mohan Ekanathan <span class="wm-pn">CMILT</span></div>
+<div class="rl">Logistics &amp; Supply Chain Professional</div>
+<a href="https://www.linkedin.com/in/mohanekanathan/">LinkedIn <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+</aside>
+<div class="hmain">
+<h1>Harmonized System Code (HS Code)</h1>
+<p class="hsub">Arranged by Degree of Manufacture: From Raw to Refined</p>
+<div class="story3" id="story3">
+<p>Years ago, during my first customs classification course, a trainer shared a thought that has stayed with me ever since:</p>
+<p class="quote">“Evolution of Mankind”</p>
+<p>At first, it sounded like an unusual way to describe a customs classification system. But the more I understood its structure, the more sense it made.</p>
+<p>It begins with live animals, followed by farming and food preparation, then moves through mining, minerals, chemistry, crafts, textiles, metals and machinery, eventually reaching the finest expressions of human creativity: works of art.</p>
+<p>In its 21 Sections, the Harmonized System tells a remarkable story — not just of goods traded across borders, but of humanity's journey from survival and cultivation to invention, industry and artistic expression.</p>
+<p>Back then, finding an HS code was a very different experience. We relied on customs classification handbooks, manually searching through the index and chapters, or using a CD-ROM to look up the relevant classification. There were no convenient online search tools at our fingertips. It took patience, careful reading and a sound understanding of the goods being classified.</p>
+<p>That experience taught me that HS classification is much more than looking up a number. It requires understanding the product, its composition, its function and the principles behind its classification.</p>
+<p>In international freight forwarding, no shipment moves through customs without its goods being identified and classified correctly. Behind every commodity is a code that determines how it is recognised in international trade, influencing customs duties, regulatory requirements and trade statistics.</p>
+<p>The Harmonized System provides a common six-digit classification language used by more than 200 countries and economies, allowing customs authorities, shippers, freight forwarders and trade analysts worldwide to identify traded products consistently. Individual countries may extend this structure with additional digits to meet their national requirements.</p>
+<p>Yet, despite its importance, most people encounter the HS as nothing more than a lengthy list of chapters, headings and numbers. Rarely do we explore the story behind its structure.</p>
+<p>This guide grew out of my research into the architecture of the Harmonized System, combined with lessons from everyday freight forwarding and customs operations.</p>
+<p>Join me on a journey through human evolution and international trade. Follow the traveller from the earliest days of hunting and gathering to the creation of works of art. Explore all 21 Sections as the journey unfolds, and discover how something as familiar as a coffee bean finds its place in the global language of trade.</p>
+<p>Because understanding the HS Code is not simply about memorising numbers. It is about understanding the story behind the goods we move.</p>
+<p class="sign"><b>Designed by Mohan Ekanathan, CMILT</b><br>Logistics and Supply Chain Professional | 25 Years of Experience in Freight Forwarding, Customs, 3PL and 4PL Operations</p>
+</div>
+<button class="more" id="moreBtn" aria-expanded="false" aria-controls="story3">Read more</button>
+
+<div class="hrow"><div class="chips"><span>21 Sections</span><span>96 Chapters</span><span>6 digits worldwide</span></div>
+<div class="cta"><button class="pri" id="startWalk"><i class="ti ti-player-play" aria-hidden="true"></i> Start the walk</button><button id="browse">Browse Sections</button></div></div>
+</div>
+</div></section>
+
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding:8px 0 10px}
+.hint{font-size:14px;color:var(--mute)}
+.tools button{border:0;min-height:44px;padding:0 8px;text-decoration:underline;font-size:14px}
+details.acc{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 12px}
+details.acc>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:14px 16px;min-height:56px}
+details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary h2{font-size:19px;flex:1}
+.sb{flex:none;display:inline-flex;align-items:center;font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;border:1px solid var(--navy);color:var(--navy);white-space:nowrap}
+details.acc[open]>summary .sb{background:var(--navyfill);border-color:var(--navyfill);color:#F5EFE3}
+.sb .h{display:none}details.acc[open] .sb .h{display:inline}details.acc[open] .sb .s{display:none}
+
+.pb{padding:0 16px 18px}
+.cap{font-size:15px;color:var(--mute);margin:0 0 12px}
+</style>
+<main class="wrap">
+<div class="tools"><span class="hint"><i class="ti ti-hand-finger" aria-hidden="true"></i> Every topic is folded. Tap Show to open a topic, Hide to close it.</span><span><button id="openAll">Expand all</button><button id="closeAll">Collapse all</button></span></div>
+
+<style>
+.stage{position:relative;height:300px;overflow:hidden;border-radius:10px;background:light-dark(#DCEBF2,#1A2630)}
+.world{position:absolute;left:0;top:0;height:300px;will-change:transform}
+.man{position:absolute;bottom:44px;left:50%;width:60px;margin-left:-40px;height:110px;transform-origin:50% 100%}
+.man svg{width:100%;height:100%;overflow:visible}
+.crates{position:absolute;left:calc(50% + 30px);right:8px;bottom:48px;max-height:240px;display:flex;flex-wrap:wrap;align-content:flex-end;gap:4px}.wpl{display:flex;align-items:center;gap:5px;background:#FFFDF8;border:1px solid #C9B48F;border-radius:999px;padding:2px 10px 2px 2px;font:500 12px/1.2 Inter,sans-serif;color:#3B2510;animation:pp .35s cubic-bezier(.3,1.4,.6,1) both}.wpl b{color:#fff;border-radius:999px;min-width:24px;height:24px;display:flex;align-items:center;justify-content:center;font:600 11px Lexend,sans-serif}.wpl i{font-size:14px}.wpl.rsv{background:transparent;border-style:dashed;color:#6E7377}@keyframes pp{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}@media(max-width:520px){.stage{height:390px}.crates{left:6px!important;right:6px;top:6px;bottom:auto;flex-wrap:wrap;gap:3px;max-height:none}.wpl{font-size:10px;padding:1px 6px 1px 1px;gap:3px}.wpl b{min-width:18px;height:18px;font-size:9.5px}.wpl i{font-size:11px}}
+.crates:empty{border:0}
+
+.crate{width:46px;height:46px;background:#C9965B;border:2px solid #7E5427;border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#3B2510;position:relative;animation:drop .45s cubic-bezier(.3,1.4,.6,1) both}
+.crate::before,.crate::after{content:"";position:absolute;left:0;right:0;height:2px;background:#9E6F3A}
+.crate::before{top:9px}.crate::after{bottom:9px}
+.crate b{font:600 13px Lexend,sans-serif;line-height:1;background:#F3E3C6;padding:1px 4px;border-radius:2px;z-index:1}
+.crate i{font-size:19px;line-height:1.1;z-index:1}
+.crate.rsv{background:transparent;border-style:dashed;color:var(--mute)}
+.crate.rsv::before,.crate.rsv::after{display:none}
+.sgp{transform-box:fill-box;transform-origin:50% 100%;transition:transform .5s cubic-bezier(.3,1.5,.6,1),filter .5s}
+.sgp.pop{transform:scale(1.35);filter:drop-shadow(0 0 6px #F2C75C) drop-shadow(0 0 14px #F2C75C)}
+.clabel{display:none!important;position:absolute;left:10px;top:10px;font:500 13px Lexend,sans-serif;background:var(--card);color:var(--ink);padding:4px 10px;border-radius:8px;border:1px solid var(--line)}
+.clabel:empty{display:none}
+.intro{position:absolute;left:12px;right:12px;top:12px;text-align:center;font:500 clamp(16px,3.6vw,22px)/1.3 Lexend,sans-serif;color:#2B2622;text-shadow:0 1px 0 #F5EFE3;transition:opacity .4s}
+.intro:empty{display:none}
+.crates.many .crate{width:36px;height:36px}.crates.many .crate i{font-size:14px}.crates.many .crate b{font-size:10px}
+@keyframes drop{from{transform:translateY(-160px);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:600px){.crate{width:40px;height:40px}.crate i{font-size:16px}.crate b{font-size:12px}}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.ctl button{padding:0 12px}
+.ctl select{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 8px}
+.prog{font-size:14px;color:var(--mute);margin-left:auto}
+.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.card .hd{padding:12px 16px;color:#F5EFE3}
+.card .hd .rn{display:block;font:600 30px Lexend,sans-serif;white-space:nowrap;margin-bottom:2px}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.tile{display:flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:3px 12px 3px 3px;background:var(--card);font-size:13px;line-height:1.2}
+.tile b{font:600 12px Lexend,sans-serif;color:#fff;background:var(--tc,var(--navy));border-radius:999px;min-width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+.tile i{font-size:16px;color:var(--mute)}
+.tile span{font-size:13px;line-height:1.25}
+.card .hd .sec{display:block;font:600 14px Inter,sans-serif;letter-spacing:.04em;opacity:.9}
+.hold{margin:14px 0 0;font:500 15px Lexend,sans-serif}
+.lad{margin:14px 0 0;display:grid;gap:4px}
+.lad div{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;padding:6px 10px;border-radius:6px;color:#fff;font-size:14px}
+.lad b{font:600 15px Lexend,sans-serif;min-width:5.2em;white-space:nowrap}
+.lad div:nth-child(2){margin-left:12px}.lad div:nth-child(3){margin-left:24px}.lad div:nth-child(4){margin-left:36px}
+.legend{font-size:14px;color:var(--mute);margin:10px 0 0}
+.card .hd h3{font-size:20px}
+.card .hd small{display:block;font-size:13px;opacity:.9}
+.card .bd{padding:14px 16px}
+.card .why{font-size:17px;margin:0 0 10px}
+.ex{display:flex;flex-wrap:wrap;gap:6px}
+.ex span{font-size:13px;padding:3px 10px;border-radius:8px;border:1px solid var(--line)}
+.note{margin:10px 0 0;font-size:14px;color:var(--mute);border:1px dashed var(--nat);border-radius:8px;padding:6px 10px}
+.trails{margin-top:18px}
+.trails h3{font-size:16px;margin-bottom:8px}
+.trail{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 8px;font-size:14px}
+.trail span{padding:3px 10px;border-radius:8px;background:var(--chip);color:var(--navy)}
+.trail i{color:var(--mute)}
+</style>
+<details class="acc" id="walk">
+<summary><h2>The evolution walk: degree of manufacture</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p class="cap">Officially, the HS orders goods by their <em>degree of manufacture</em>, from raw and natural to processed and complex. We call it the evolution of mankind. Press play: the traveller starts with nothing, then walks through all 21 Sections. At each stop the Chapter pills appear, each with its two-digit number and name, and the card below tells the Section's story with examples. Watch his clothes change as mankind evolves.</p>
+<div class="stage" id="stage" aria-label="Animated walk through the 21 HS Sections">
+<svg class="world" id="world" aria-hidden="true"></svg>
+<div class="man" id="man" aria-hidden="true"></div>
+<div class="clabel" id="clabel"></div>
+<div class="crates" id="crates" aria-hidden="true"></div>
+<div class="intro" id="intro" aria-live="polite"></div>
+</div>
+<div class="ctl">
+<button id="prev" aria-label="Previous Section"><i class="ti ti-player-track-prev" aria-hidden="true"></i></button>
+<button class="pri" id="play" aria-label="Play"><i class="ti ti-player-play" aria-hidden="true"></i></button>
+<button id="next" aria-label="Next Section"><i class="ti ti-player-track-next" aria-hidden="true"></i></button>
+<button id="speed">1×</button>
+<select id="jump" aria-label="Jump to Section"></select>
+<button id="snd" aria-label="Turn sound on" aria-pressed="false"><i class="ti ti-volume-off" aria-hidden="true"></i></button>
+<span class="prog" id="prog"></span>
+</div>
+<div class="card" id="card" aria-live="polite"></div>
+</div>
+</div>
+</details>
+
+<style>
+.cbar{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap;font:600 clamp(30px,6vw,46px) Lexend,sans-serif;margin:6px 0 2px}
+.cbar .nat{color:var(--craft);transition:opacity .3s}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:4px;margin:8px 0}
+.shelf span{height:34px;border-radius:4px;display:grid;place-items:center;font:600 12px Lexend,sans-serif;color:#fff;cursor:default}
+.shelf span.emp{background:transparent!important;border:2px dashed var(--mute);color:var(--mute)}
+.shelf span.door{background:transparent!important;border:2px solid var(--nat);color:var(--ink)}
+.tlbar{position:relative;height:64px;margin:10px 8px 6px}
+.tlbar .ln{position:absolute;left:0;right:0;top:20px;height:4px;background:var(--line);border-radius:2px}
+.tlbar button{position:absolute;top:10px;transform:translateX(-50%);min-height:24px;width:24px;height:24px;padding:0;border-radius:50%;border:3px solid var(--navyfill);background:var(--card)}
+.tlbar button.on{background:var(--navyfill)}.tlbar button.now{border-color:#B7832F}
+.tlbar small{position:absolute;top:38px;transform:translateX(-50%);font-size:12px;color:var(--mute);white-space:nowrap}
+.scan{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg);margin:8px 0 14px}
+.flags{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}
+.flags div{border:2px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;opacity:.35;transition:opacity .3s,border-color .3s,background .3s}
+.flags div.on{opacity:1;border-color:#B3261E;background:light-dark(#FBEDEC,#3A2220)}
+.flags i{font-size:18px;margin-right:4px}
+.scode{font:600 22px Lexend,sans-serif;color:var(--navy);position:relative;display:inline-block;padding:2px 8px;overflow:hidden}
+.scode::after{content:"";position:absolute;top:0;bottom:0;width:6px;left:-10px;background:#B3261E;opacity:.7}
+.scode.go::after{animation:sw2 .9s linear}
+@keyframes sw2{to{left:100%}}
+.stack{display:flex;height:34px;border-radius:8px;overflow:hidden;margin:4px 0 4px}
+.stack div{display:grid;place-items:center;color:#fff;font-size:12px;white-space:nowrap;overflow:hidden;transition:width .3s}
+</style>
+<details class="acc" id="what">
+<summary><h2>What is an HS code?</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p>The Harmonized System (HS) is an international product classification developed and maintained by the World Customs Organization (WCO). More than 200 countries and economies use it as the base of their customs tariffs and trade statistics.</p>
+<p>Every traded product gets a six-digit code that means the same thing everywhere. The first two digits name the Chapter, the next two the heading, and the last two the subheading. Countries may add more digits for their own tariff and statistics.</p>
+<p>The Chapters are grouped into 21 Sections and arranged by degree of manufacture: natural goods such as live animals and plants come first, and more processed, technologically complex goods such as machinery and instruments come later.</p>
+<h3 class="h3">Same 6 digits, different national endings</h3>
+<div class="cbar" aria-live="polite"><span style="color:var(--navy)">09</span><span style="color:var(--chem)">01</span><span style="color:var(--dig)">.21</span><span class="nat" id="natD"></span></div>
+<p class="note2" id="natL" style="margin:0"></p>
+<p class="cap" style="margin-top:6px">Roasted coffee. The coloured 6 digits stay the same everywhere; the ending changes with each country's tariff. Illustrative endings.</p>
+</div>
+</details>
+
+<style>
+.ladder{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px}
+.ladder span{font-size:13px;padding:5px 10px;border-radius:8px;color:#fff}
+.ladder i{color:var(--mute)}
+.lv0{background:#1F3A5F}.lv1{background:#1F7A7A}.lv2{background:#B7832F}.lv3{background:#6B4C7A}
+.pt{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg);scroll-behavior:smooth}
+.pti{position:relative;display:flex;gap:44px;padding:16px;width:max-content;align-items:flex-start}
+.ptl{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.col{display:flex;flex-direction:column;gap:6px;width:200px;position:relative;z-index:1}
+.col h4{margin:0 0 2px;font:500 12px Inter,sans-serif;color:var(--mute)}
+.bx{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:8px;align-items:center;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:14px;line-height:1.25;color:var(--ink)}
+.bx:focus-visible{outline:3px solid var(--dig)}
+.bx b{font:600 15px Lexend,sans-serif;white-space:nowrap;flex:none}
+.bx.on{border-width:2px;color:#fff}
+.bx .sw{width:6px;align-self:stretch;border-radius:3px;flex:none}
+.bx.note{cursor:default;color:var(--mute);border-style:dashed;font-size:13px}
+.rootbx{background:#1F3A5F;color:#F5EFE3;cursor:default}
+.ptgo{margin-top:6px}
+</style>
+<details class="acc" id="sections">
+<summary><h2>The 21 Sections</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p class="cap">The HS has four levels. Tap a Section to grow its branch to the right, then tap any Chapter and its heading to follow one typical example down to 6 digits.</p>
+<div class="ladder"><span class="lv0">Section · I to XXI</span><i class="ti ti-arrow-right"></i><span class="lv1">Chapter · 2 digits</span><i class="ti ti-arrow-right"></i><span class="lv2">Heading · 4 digits</span><i class="ti ti-arrow-right"></i><span class="lv3">Subheading · 6 digits</span></div>
+<div class="cf"><label for="cfq" class="cfl"><i class="ti ti-search" aria-hidden="true"></i> Find a code</label><div class="cfr"><input id="cfq" inputmode="numeric" autocomplete="off" placeholder="e.g. 8517 or 0901.21"><button id="cfgo" type="button">Find</button></div><div id="cfm" class="cfm" aria-live="polite">Type a 4 or 6-digit code. The tree jumps to its Section and Chapter.</div></div>
+<div class="pt" id="pt"><div class="pti" id="pti"><svg class="ptl" id="ptl" aria-hidden="true"></svg></div></div>
+</div>
+</details>
+<style>
+.cf{margin:10px 0 12px}.cfl{font-weight:600;display:block;margin-bottom:6px}.cfr{display:flex;gap:8px}.cfr input{flex:1;min-width:0;max-width:320px;padding:8px 10px;border:1px solid var(--navy);border-radius:8px;font:inherit}.cfr button{min-height:38px;padding:0 16px;border-radius:8px;border:none;background:var(--navy);color:#fff;font:inherit;font-weight:600;cursor:pointer}.cfm{margin-top:8px;font-size:14px;line-height:1.5}.cfm .cfp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}.cfm .cfp span{padding:3px 8px;border-radius:6px;color:#fff;font-size:13px}.cfm.bad{color:#B0352A}.hc{display:block;font-size:11px;opacity:.75;font-weight:500;margin-top:2px}
+</style>
+
+<style>
+.code{font:600 clamp(36px,9vw,56px) Lexend,monospace;letter-spacing:.02em;margin:8px 0 12px;min-height:1.2em}
+.c2{color:var(--navy)}.c4{color:var(--chem)}.c6{color:var(--dig)}
+.lvl{display:grid;gap:8px;margin:0 0 14px}
+.lvl div{display:flex;gap:10px;align-items:baseline;padding:8px 12px;border-radius:8px;border:1px solid var(--line);opacity:.35;transition:opacity .3s}
+.lvl div.on{opacity:1}
+.lvl b{font-family:Lexend,sans-serif;font-weight:500;min-width:4.5em}
+</style>
+<details class="acc" id="build">
+<summary><h2>How a code is built: 2 → 4 → 6</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p class="cap">Follow a coffee bean. Each step adds two digits and narrows the description.</p>
+<div class="code" id="code" aria-live="polite"><span style="color:var(--line)">_ _ _ _ . _ _</span></div>
+<div class="lvl" id="lvl">
+<div><b class="c2">09</b><span>Chapter: coffee, tea and spices (Section II, farming)</span></div>
+<div><b class="c4">0901</b><span>Heading: coffee</span></div>
+<div><b class="c6">0901.21</b><span>Subheading: roasted coffee, not decaffeinated</span></div>
+<div><b style="color:var(--mute)">+ more</b><span>Each country may add digits for its own tariff and statistics</span></div>
+</div>
+<button class="pri" id="buildBtn"><i class="ti ti-coffee" aria-hidden="true"></i> Build the code</button>
+</div>
+</details>
+
+
+
+<style>
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.tl div{position:relative;padding:0 0 14px 18px}
+.tl div::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--navy)}
+.tl b{font-family:Lexend,sans-serif;font-weight:500;display:block}
+.tl .now::before{background:var(--dig)}
+</style>
+<details class="acc" id="editions">
+<summary><h2>Editions: HS 2022 now, HS 2028 next</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb"><div class="tlbar" id="tlbar"><div class="ln"></div></div><p id="tlT" aria-live="polite" style="font-weight:500;margin:0 0 12px"></p></div>
+</details>
+
+<style>
+.clf{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg);margin:8px 0 18px}
+.clf .row{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.clf button.sel,.gates button.sel,.scan button.sel{background:var(--navyfill);color:#F5EFE3;border-color:var(--navyfill)}
+.clf .q{font:500 16px Lexend,sans-serif;margin:8px 0 4px}
+.clf .hintx{color:var(--craft);font-size:14px;min-height:1.2em}
+.path{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:10px 0 6px}
+.path div{border-radius:10px;padding:10px 12px;color:#fff;opacity:.15;transform:translateY(6px);transition:opacity .4s,transform .4s}
+.path div.on{opacity:1;transform:none}
+.path small{display:block;font-size:12px;opacity:.9}
+.path b{display:block;font:600 20px Lexend,sans-serif}
+.note2{font-size:14px;color:var(--mute)}
+.gates{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg);margin:8px 0 18px}
+.track{position:relative;height:120px;margin:10px 0;border-radius:8px;background:light-dark(#E9E2D5,#2C2824);overflow:hidden}
+.track .road{position:absolute;left:0;right:0;bottom:22px;height:6px;background:var(--line)}
+.gate{position:absolute;bottom:22px;width:84px;margin-left:-42px;text-align:center}
+.gate .arch{height:62px;border:4px solid var(--mute);border-bottom:0;border-radius:8px 8px 0 0;display:grid;place-items:center;font:600 13px Lexend,sans-serif;color:var(--ink);background:var(--card);transition:background .3s,border-color .3s,color .3s}
+.gate.g .arch{background:#4F7D3A;border-color:#4F7D3A;color:#fff}.gate.a .arch{background:#B7832F;border-color:#B7832F;color:#fff}.gate.r .arch{background:#B3261E;border-color:#B3261E;color:#fff}
+@media(max-width:600px){.gate{width:62px;margin-left:-31px}.gate .arch{font-size:12px;height:54px}}
+.stamp{position:absolute;top:8px;transform:translateX(-50%) scale(.6) rotate(-6deg);opacity:0;font:600 16px Lexend,sans-serif;color:var(--navy);border:3px solid var(--navy);border-radius:6px;padding:2px 8px;background:var(--card);transition:opacity .3s,transform .3s;white-space:nowrap}
+@media(max-width:600px){.stamp{font-size:12px;padding:1px 5px;border-width:2px}}
+.stamp.on{opacity:1;transform:translateX(-50%) scale(1) rotate(-6deg)}
+.shift{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:6px 0 10px}
+.shift div{border:2px solid var(--line);border-radius:10px;padding:10px;text-align:center;background:var(--card);opacity:.35;transition:opacity .4s,border-color .4s}
+.shift div.on{opacity:1;border-color:#1F7A7A}.shift div.ch{border-color:#B7832F;box-shadow:0 0 0 3px #B7832F55}
+.shift b{display:block;font:600 22px Lexend,sans-serif;color:var(--navy)}.shift span{font-size:13px;color:var(--mute)}
+.trails{margin-top:6px}.trail{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 8px;font-size:14px}.trail span{padding:3px 10px;border-radius:8px;background:var(--chip);color:var(--navy)}.trail i{color:var(--mute)}
+.box{position:absolute;bottom:28px;left:2%;width:34px;height:28px;background:#C9965B;border:2px solid #7E5427;border-radius:3px;transition:left 3s linear;z-index:2}
+.gres{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:8px 0}
+.gres div{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px;background:var(--card)}
+.gres b{display:block;font-family:Lexend,sans-serif;font-weight:500}
+.sl{display:grid;gap:6px;margin:10px 0}
+.sl input[type=range]{width:100%;min-height:44px;accent-color:#1F3A5F}
+.zone{height:12px;border-radius:6px;position:relative}
+.verdict{font:500 16px Lexend,sans-serif;padding:8px 12px;border-radius:8px;color:#fff}
+</style>
+<style>
+.steps{counter-reset:st;display:grid;gap:8px;margin:8px 0 16px;padding:0;list-style:none}
+.steps li{counter-increment:st;display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
+.steps li::before{content:counter(st);flex:none;width:28px;height:28px;border-radius:50%;background:var(--navyfill);color:#F5EFE3;display:grid;place-items:center;font:600 14px Lexend,sans-serif}
+.gri{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:8px 0 16px}
+.gri div{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg)}
+.gri b{display:block;font:600 16px Lexend,sans-serif;color:var(--navy);margin-bottom:4px}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 16px}
+.cards3 div{border-radius:10px;padding:14px;color:#fff}
+.cards3 b{display:block;font:600 18px Lexend,sans-serif;margin-bottom:4px}
+.h3{font-size:17px;margin:16px 0 6px}
+.codecmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:8px 0 6px}
+.codecmp>div{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg)}
+.codecmp .cd{font:600 26px Lexend,sans-serif;letter-spacing:.02em;margin:4px 0}
+.case{border-left:4px solid var(--craft);background:var(--bg);padding:12px 14px;margin:10px 0 14px}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0}
+.calc label{font-size:14px;color:var(--mute);display:grid;gap:4px}
+.calc input{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0 14px}
+.res div{background:var(--chip);border-radius:8px;padding:10px 12px}
+.res b{display:block;font:600 22px Lexend,sans-serif;color:var(--navy)}
+.trn{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--navy);border-radius:10px;background:var(--card);text-decoration:none;color:var(--ink);max-width:560px}.trn>i{font-size:26px;color:var(--navy)}.trn b{display:block;font-family:Lexend,sans-serif;font-weight:500;color:var(--navy)}.trn small{color:var(--mute);font-size:14px}.trn span{flex:1}.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px 20px;margin:8px 0 16px}
+.gl div{border-bottom:1px solid var(--line);padding:6px 0}
+.gl b{font-family:Lexend,sans-serif;font-weight:500}
+.qz{border:1px solid var(--line);border-radius:10px;padding:12px;margin:0 0 10px;background:var(--bg)}
+.qz p{margin:0 0 8px;font-weight:500}
+.qz .op{display:flex;flex-wrap:wrap;gap:8px}
+.qz button.ok{background:#4F7D3A;border-color:#4F7D3A;color:#fff}
+.qz button.no{background:#B3261E;border-color:#B3261E;color:#fff}
+.qz .fb{font-size:14px;color:var(--mute);margin-top:6px;min-height:1em}
+</style>
+
+<details class="acc" id="find">
+<summary><h2>How to find the right code</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p class="cap">Customs, traders and courts all use the same method: the six General Rules for the Interpretation of the HS, read together with the Section and Chapter Notes. Here they are in plain words, followed by the practical steps.</p>
+<h3 class="h3">Try it: mini classifier</h3>
+<div class="clf" id="clf"><p class="note2" style="margin:0 0 6px">Pick a product and answer the questions. Watch the path light up from Section to subheading. Illustrative learning tool, not an official classification.</p><div class="row" id="clfP"></div><div id="clfQ"></div><div class="path" id="clfPath"></div><div class="note2" id="clfNote"></div></div>
+<h3 class="h3">The six rules in plain words</h3>
+<div class="gri">
+<div><b>Rule 1 · Headings and Notes decide</b>Classify by the wording of the headings and the Section and Chapter Notes. Section and Chapter titles are only signposts.</div>
+<div><b>Rule 2 · Unfinished and mixed goods</b>(a) An unfinished or unassembled article goes with the finished article if it already has its essential character. (b) A heading for a material also covers mixtures of it; if that leads to two headings, go to Rule 3.</div>
+<div><b>Rule 3 · When two headings fit</b>(a) The most specific description wins. (b) For mixtures, composite goods and retail sets, the part that gives the essential character decides. (c) If still tied, take the heading that comes last in number order.</div>
+<div><b>Rule 4 · Most similar goods</b>If none of the rules above works, use the heading for the goods it most closely resembles.</div>
+<div><b>Rule 5 · Cases and packing</b>(a) Specially shaped cases made for an article, such as an instrument case, go with that article. (b) Normal packing goes with the goods, unless it is clearly made for repeated use.</div>
+<div><b>Rule 6 · Subheadings</b>Choose the subheading the same way, comparing only subheadings at the same level and reading the subheading notes.</div>
+</div>
+<h3 class="h3">The fine print: Notes</h3>
+<p>Section and Chapter Notes are part of the legal text: they say what a Chapter includes and, just as often, what it excludes. The WCO's Explanatory Notes give the official interpretation, with descriptions of goods and examples. Customs, traders and courts rely on them in disputes.</p>
+<h3 class="h3">Seven steps to your code</h3>
+<ol class="steps">
+<li><span><b>Describe the product fully.</b> What it is, what it is made of, what it does, how it is used and how it is packed.</span></li>
+<li><span><b>Find the likely Section and Chapter</b> from the material or the function.</span></li>
+<li><span><b>Read the Section and Chapter Notes</b> for inclusions and exclusions.</span></li>
+<li><span><b>Choose the 4-digit heading</b> with Rules 1 to 5.</span></li>
+<li><span><b>Choose the 6-digit subheading</b> with Rule 6.</span></li>
+<li><span><b>Add the national digits</b> from the importing country's own tariff.</span></li>
+<li><span><b>Confirm and record it:</b> check published rulings, ask your customs broker, request an advance ruling for new or doubtful products, and keep a record of the decision.</span></li>
+</ol>
+<h3 class="h3">Worked example: a leather handbag</h3>
+<div class="lad" style="margin-top:6px">
+<div style="background:#1F3A5F"><b>Step 1–2</b><span>Leather, for carrying personal items → Section VIII, Chapter 42</span></div>
+<div style="background:#1F7A7A"><b>Heading</b><span>4202 · trunks, cases and bags, including handbags (Rule 1)</span></div>
+<div style="background:#B7832F"><b>Subheading</b><span>4202.21 · handbags with an outer surface of leather (Rule 6)</span></div>
+<div style="background:#6B4C7A"><b>Then</b><span>Add the importing country's national digits</span></div>
+</div>
+</div>
+</details>
+
+<details class="acc" id="differ">
+<summary><h2>Same goods, different codes: why customs disagree</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p class="cap">A familiar story in every port: the exporter declares one code, and the importing country's customs decides on another. It is not a local problem. It happens worldwide.</p>
+<h3 class="h3">The same pump, two declarations (illustrative)</h3>
+<div class="gates">
+<p class="note2" style="margin:0 0 6px">Press Ship it and watch the same pump get two codes. Illustrative digits.</p>
+<div class="track" style="height:150px" aria-hidden="true"><div class="road"></div>
+<div class="gate" id="d1" style="left:25%;width:110px;margin-left:-55px"><div class="arch" style="font-size:12px">Export customs</div></div>
+<div class="gate" id="d2" style="left:75%;width:110px;margin-left:-55px"><div class="arch" style="font-size:12px">Import customs</div></div>
+<div class="box" id="dBox"></div>
+<div id="dS1" class="stamp" style="left:25%">8413.70<span style="color:var(--dig)">.10</span></div>
+<div id="dS2" class="stamp" style="left:75%">8413.70<span style="color:var(--craft)">.90.00</span></div>
+</div>
+<button class="pri" id="dGo"><i class="ti ti-ship" aria-hidden="true"></i> Ship it</button>
+<p class="note2" id="dMsg" aria-live="polite" style="margin:8px 0 0"></p>
+</div>
+
+<p class="cap">Only the first 6 digits are the same worldwide. And even those can be read differently by two customs offices.</p>
+<h3 class="h3">Five common causes</h3>
+<ul>
+<li><b>National digits:</b> each country adds its own digits beyond the shared six, so an export code may not exist in the import tariff.</li>
+<li><b>Different readings of the rules:</b> two officers can apply the six rules and the Notes differently.</li>
+<li><b>Vague descriptions:</b> "spare parts" or "accessories" invites a challenge.</li>
+<li><b>Edition gaps:</b> countries move to a new HS edition at different times.</li>
+<li><b>Risk checks:</b> customs looks hard at codes with lower duty rates or trade-agreement benefits.</li>
+</ul>
+<h3 class="h3">Who decides?</h3>
+<p>At import, the importing country's tariff and customs decide. The exporter's code serves the export side. Use it as a guide, not as the answer.</p>
+<h3 class="h3">What it can cost</h3>
+<p>Duty differences, back-duty and penalties, inspections and delays, and lost trade-agreement benefits when the origin rule depends on the code.</p>
+<h3 class="h3">A real case: blanket or garment?</h3>
+<div class="case">
+<p style="margin:0 0 6px">In the United States, a sleeved fleece blanket sold as the "Snuggie" went to court. US Customs classed it as a garment under heading 6114, at 14.9% duty. The importer argued it was a blanket (heading 6301, 8.5% duty) and pointed out that its purchase orders, specifications and invoices called it a blanket. In 2017 the US Court of International Trade agreed: it is a blanket, sleeves or not.</p>
+<div class="gates">
+<p class="note2" style="margin:0 0 6px">Both sides of the case, then the verdict.</p>
+<svg viewBox="0 0 360 170" width="100%" style="max-width:560px;display:block" role="img" aria-label="A balance scale weighing garment against blanket">
+<rect x="176" y="40" width="8" height="110" fill="#8A7F72"/><rect x="140" y="150" width="80" height="10" rx="3" fill="#8A7F72"/>
+<g id="beam" style="transform-origin:180px 40px;transition:transform 1.2s ease">
+<rect x="40" y="36" width="280" height="8" rx="4" fill="#5E554C"/>
+<line x1="60" y1="44" x2="60" y2="92" stroke="#8A7F72" stroke-width="2"/><line x1="300" y1="44" x2="300" y2="92" stroke="#8A7F72" stroke-width="2"/>
+<path d="M10 92h100l-10 22h-80z" fill="#1F3A5F"/><text x="60" y="108" text-anchor="middle" style="font:600 12px Lexend,sans-serif;fill:#F5EFE3">Garment</text>
+<path d="M250 92h100l-10 22h-80z" fill="#A65A3A"/><text x="300" y="108" text-anchor="middle" style="font:600 12px Lexend,sans-serif;fill:#F5EFE3">Blanket</text>
+</g></svg>
+<div class="codecmp">
+<div><b>Customs said: garment</b><small style="display:block;margin-top:4px">Heading 6114, 14.9% duty. It has sleeves, and the marketing stressed wearing them.</small></div>
+<div><b>Importer said: blanket</b><small style="display:block;margin-top:4px">Heading 6301, 8.5% duty. Open back, no closures, and its orders, specifications and invoices called it a blanket.</small></div>
+</div>
+<button class="pri" id="vGo" style="margin-top:8px"><i class="ti ti-gavel" aria-hidden="true"></i> See the verdict</button>
+<p id="vMsg" aria-live="polite" style="margin:8px 0 0"></p>
+</div>
+<p style="margin:8px 0 0"><b>Lessons:</b> classification can turn on a single feature, the Notes and Explanatory Notes carry real weight, and how your own documents describe the goods matters. <a href="https://www.cit.uscourts.gov/sites/cit/files/17-15.pdf">Read the court decision (PDF)</a></p>
+</div>
+<h3 class="h3">Prevention checklist</h3>
+<ul>
+<li>Write a full description: material, function, use and model number.</li>
+<li>Keep data sheets, drawings and photos ready.</li>
+<li>Check the code in both the exporting and importing countries' tariffs.</li>
+<li>Agree the code with your customs broker before the goods ship.</li>
+<li>Ask for an advance ruling for new or doubtful products, where available.</li>
+<li>Keep a record of past customs decisions for the same product.</li>
+</ul>
+<h3 class="h3">If customs disagrees</h3>
+<ol>
+<li>Ask for the reasoning and the code they propose, in writing.</li>
+<li>Submit technical documents: data sheets, catalogues, photos.</li>
+<li>Refer to the Notes, Explanatory Notes and published rulings that support your code.</li>
+<li>Use the formal review or appeal route if needed.</li>
+</ol>
+<p class="cap"><em>General guidance only. Procedures, deadlines and penalties differ by country.</em></p>
+</div>
+</details>
+
+<details class="acc" id="three">
+<summary><h2>Code, origin, value: the three customs questions</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p class="cap">Every import declaration answers three questions. Together they decide the duty, the tax and any trade-agreement benefit.</p>
+<div class="cards3">
+<div style="background:#1F3A5F"><b>What is it?</b>Classification: the HS code.</div>
+<div style="background:#1F7A7A"><b>Where is it from?</b>Origin: the country where the goods count as made.</div>
+<div style="background:#B7832F"><b>What is it worth?</b>Customs value: the base on which duty is charged.</div>
+</div>
+<h3 class="h3">Try it: one shipment, three gates</h3>
+<div class="gates">
+<p class="note2" style="margin:0 0 6px">A pair of leather shoes passes the three customs questions. Choose branded or unbranded, set the declared price, then send the shipment. Illustrative numbers only.</p>
+<div class="row" style="display:flex;flex-wrap:wrap;gap:8px"><button id="gU" class="sel">Unbranded shoes</button><button id="gB">Famous-brand shoes</button></div>
+<div class="sl"><label for="gP">Declared price per pair: <b id="gPv"></b></label><input id="gP" type="range" min="5" max="200" step="1" value="30"><div class="zone" id="gZ" aria-hidden="true"></div><small class="note2" id="gRef"></small></div>
+<div class="track" aria-hidden="true"><div class="road"></div><div class="gate" id="g1" style="left:22%"><div class="arch">Code</div></div><div class="gate" id="g2" style="left:50%"><div class="arch">Origin</div></div><div class="gate" id="g3" style="left:78%"><div class="arch">Value</div></div><div class="box" id="gBox"></div></div>
+<button class="pri" id="gGo"><i class="ti ti-truck" aria-hidden="true"></i> Send the shipment</button>
+<div class="gres" id="gRes" aria-live="polite"></div>
+</div>
+<h3 class="h3">How customs value works</h3>
+<p>Under the WTO Customs Valuation Agreement, the starting point is the transaction value: the price actually paid or payable for the goods, plus certain additions such as some royalties and licence fees. Depending on the country, freight and insurance up to the port of import are included (CIF basis) or not (FOB basis).</p>
+<h3 class="h3">Example: two pairs of shoes</h3>
+<div class="codecmp">
+<div><small>Unbranded leather shoes</small><div class="cd">USD 100</div><small>Price consistent with similar goods. Usually accepted.</small></div>
+<div><small>Leather shoes of a famous brand</small><div class="cd">USD 100?</div><small>Same HS heading, but far below the usual price for that brand. Customs will ask questions.</small></div>
+</div>
+<ul>
+<li><b>Value doubt:</b> when customs has reason to doubt a declared value, it can ask for proof such as the contract, payment records and price lists. If the doubt remains, it can set the value by another method, and it must explain its decision in writing.</li>
+<li><b>Brand royalties:</b> if the buyer must pay a royalty or licence fee for the brand as a condition of the sale, it may have to be added to the customs value.</li>
+<li><b>Brand protection:</b> in many countries, including India and the EU, brand owners can record their trademarks with customs. Suspected fakes can then be held at the border, so a branded product at a no-name price may be checked as a possible counterfeit too.</li>
+</ul>
+<p class="cap"><em>A full Customs Valuation and Brand Protection Guide is planned. See "Coming soon" below.</em></p>
+</div>
+</details>
+
+<style>
+.otest{display:grid;gap:8px;margin:10px 0 14px}
+.otest div{border:1px solid var(--line);border-left:4px solid var(--chem);border-radius:0;padding:10px 12px;background:var(--bg)}
+.otest b{font-family:Lexend,sans-serif;font-weight:500;display:block}
+.otest small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.soon{border:1px dashed var(--nat);border-radius:10px;padding:14px 16px;background:var(--bg)}
+.soon b{font-family:Lexend,sans-serif;font-weight:500}
+</style>
+<details class="acc" id="origin">
+<summary><h2>HS code and rules of origin</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<h3 style="font-size:17px;margin:0 0 6px">Why origin matters</h3>
+<p style="margin:0 0 6px">Every shipment has a "nationality": the country where the goods are considered to be made. Customs uses it to decide:</p>
+<ul style="margin:0 0 12px">
+<li>whether goods get a lower or zero duty under a trade agreement (preferential origin)</li>
+<li>which general duties, quotas, labels or restrictions apply (non-preferential origin)</li>
+<li>how the goods appear in trade statistics</li>
+</ul>
+<h3 style="font-size:17px;margin:0 0 6px">How the HS code fits in</h3>
+<p>Origin rules are often written in HS language. If processing in a country changes a product's HS code enough, that country can count as its origin.</p>
+<h3 style="font-size:17px;margin:0 0 6px">Three common origin tests</h3>
+<div class="otest">
+<div><b>Tariff shift</b>The HS code changes at a set level: Chapter (2 digits), heading (4) or subheading (6).<small>Example: cotton yarn, Ch. 52, becomes a cotton shirt, Ch. 62. The Chapter changes.</small></div>
+<div style="border-left-color:var(--dig)"><b>Value added</b>A minimum share of the product's value is created locally.<small>Example: local work and materials add enough value to meet the agreement's threshold.</small></div>
+<div style="border-left-color:var(--craft)"><b>Specific process</b>A named process must take place in that country.<small>Example: the fabric must be woven, or the metal smelted, there.</small></div>
+</div>
+<h3 class="h3">Try it: watch a tariff shift</h3>
+<div class="gates">
+<p class="note2" style="margin:0 0 6px">Process raw cotton step by step. Watch the heading change, then the whole Chapter.</p>
+<div class="shift" id="shift">
+<div><small>Raw cotton</small><b>5201</b><span>Ch. 52</span></div>
+<div><small>Cotton yarn</small><b>5205</b><span>Ch. 52</span></div>
+<div><small>Woven fabric</small><b>5208</b><span>Ch. 52</span></div>
+<div><small>Men's shirt</small><b>6205</b><span>Ch. 62</span></div>
+</div>
+<button class="pri" id="sGo"><i class="ti ti-player-play" aria-hidden="true"></i> Process it</button>
+<p id="sMsg" aria-live="polite" style="margin:8px 0 0"></p>
+</div>
+<h3 class="h3">Try it: value-added test</h3>
+<div class="gates">
+<label for="vaR" class="note2">Share of the product's value added locally: <b id="vaV"></b></label>
+<input id="vaR" type="range" min="0" max="100" step="1" value="25" style="width:100%;min-height:44px;accent-color:#1F3A5F">
+<div style="position:relative;height:22px;border-radius:11px;background:var(--line);overflow:hidden"><div id="vaBar" style="height:100%;width:25%;background:#B7832F;transition:width .2s,background .2s"></div><div style="position:absolute;top:0;bottom:0;left:40%;border-left:3px dashed var(--ink)"></div></div>
+<p class="note2" style="margin:4px 0 0">Dashed line: example threshold of 40%. Real thresholds differ by agreement and product.</p>
+<p id="vaMsg" aria-live="polite" style="margin:6px 0 0;font-weight:500"></p>
+</div>
+<h3 class="h3">Follow one material</h3>
+<p class="cap">Watch materials climb the chapters as they are processed. A jump from one Chapter to another is what a tariff-shift rule looks for.</p>
+<div class="trails">
+<div class="trail"><span>Live cattle · Ch. 01</span><i class="ti ti-arrow-right"></i><span>Raw hide · Ch. 41</span><i class="ti ti-arrow-right"></i><span>Leather shoes · Ch. 64</span></div>
+<div class="trail"><span>Raw cotton · Ch. 52</span><i class="ti ti-arrow-right"></i><span>Cotton yarn · Ch. 52</span><i class="ti ti-arrow-right"></i><span>Woven shirt · Ch. 62</span></div>
+<div class="trail"><span>Sand · Ch. 25</span><i class="ti ti-arrow-right"></i><span>Glass · Ch. 70</span></div>
+<div class="trail"><span>Iron ore · Ch. 26</span><i class="ti ti-arrow-right"></i><span>Steel · Ch. 72</span><i class="ti ti-arrow-right"></i><span>Steel pipe · Ch. 73</span><i class="ti ti-arrow-right"></i><span>Pump · Ch. 84</span></div>
+</div>
+<h3 style="font-size:17px;margin:0 0 6px">What usually does not count</h3>
+<p>Simple operations such as packing, labelling, splitting into smaller lots or minor assembly generally do not give goods a new origin, even when the work is done in another country.</p>
+<h3 style="font-size:17px;margin:0 0 6px">Proving origin</h3>
+<p>Origin is usually shown with a certificate of origin or an origin declaration on the commercial documents, as each agreement requires.</p>
+
+<p class="cap" style="margin:0"><em>Each trade agreement sets its own rules and thresholds. Always check the rules of the agreement you're using.</em></p>
+</div>
+</details>
+
+<details class="acc" id="triggers">
+<summary><h2>The code triggers other rules</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p class="cap">The HS code is not only about duty. Customs systems link many other controls to it, so a wrong code can mean a missed permit.</p>
+<div class="gri">
+<div><b><i class="ti ti-license" aria-hidden="true"></i> Permits and licences</b>Some codes need an import or export licence, or approval from another government body.</div>
+<div><b><i class="ti ti-ban" aria-hidden="true"></i> Prohibited and restricted goods</b>Certain codes are banned, limited by quota or allowed only for approved importers.</div>
+<div><b><i class="ti ti-flame" aria-hidden="true"></i> Dangerous goods</b>Chemicals, batteries, gases and similar goods bring packing, labelling and transport rules. See the DG Cargo Guide in this series.</div>
+<div><b><i class="ti ti-shield" aria-hidden="true"></i> Export controls</b>Some goods and technologies with possible military use need export authorisation.</div>
+<div><b><i class="ti ti-heart-rate-monitor" aria-hidden="true"></i> Health and safety</b>Food, medicines, cosmetics and electrical goods may need certificates, registration or testing.</div>
+<div><b><i class="ti ti-scale" aria-hidden="true"></i> Extra duties</b>Anti-dumping or safeguard duties can apply to specific codes from specific countries.</div>
+</div>
+<h3 class="h3">Try it: code scanner</h3>
+<div class="scan"><p class="note2" style="margin:0 0 6px">Pick a product and scan its code. Typical examples only; the real controls depend on the importing country.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px" id="scP"></div>
+<p style="margin:10px 0 0">Code: <span class="scode" id="scC">– – – –</span></p>
+<div class="flags" id="scF"></div><p id="scN" aria-live="polite" style="margin:0"></p></div>
+<p><b>Tip:</b> when you check a code in the importing country's tariff, also check the measures listed against it, not just the duty rate.</p>
+</div>
+</details>
+
+<details class="acc" id="duty">
+<summary><h2>Duty, tax and reliefs</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<p class="cap">The code gives the duty rate and the customs value gives the base. In many countries import VAT is then charged on the value plus duty. Try it with your own numbers.</p>
+<div class="calc">
+<label>Customs value<input id="cv" type="number" min="0" step="1" value="1000" inputmode="decimal"></label>
+<label>Duty rate %<input id="dr" type="number" min="0" step="0.1" value="5" inputmode="decimal"></label>
+<label>Import VAT %<input id="vr" type="number" min="0" step="0.1" value="5" inputmode="decimal"></label>
+</div>
+<div class="stack" id="stk" aria-hidden="true"><div id="sk1" style="background:#1F3A5F"></div><div id="sk2" style="background:#B7832F"></div><div id="sk3" style="background:#1F7A7A"></div></div>
+<p class="note2" style="margin:0 0 6px"><span style="color:#1F3A5F">■</span> Customs value &nbsp; <span style="color:#B7832F">■</span> Duty &nbsp; <span style="color:#1F7A7A">■</span> Import VAT</p>
+<div class="res"><div>Duty<b id="o1"></b></div><div>VAT on value + duty<b id="o2"></b></div><div>Total duty and tax<b id="o3"></b></div></div>
+<p class="cap"><em>Illustration only. The tax base, rates and extra charges differ by country.</em></p>
+<h3 class="h3">Common reliefs</h3>
+<ul>
+<li><b>Temporary import:</b> goods that will leave again, such as equipment for a project or exhibition, may enter with duty suspended against a guarantee or an ATA Carnet.</li>
+<li><b>Re-export and duty drawback:</b> duty paid on imported goods or materials that are later exported may be refunded.</li>
+<li><b>Returned goods:</b> your own exported goods coming back unchanged may re-enter without duty. Many countries use Chapters 98 and 99 for cases like this.</li>
+<li><b>Processing and free zones:</b> goods processed for re-export, or kept in a free zone, may avoid duty until they enter the local market.</li>
+<li><b>Trade agreements:</b> lower or zero duty when the goods meet the agreement's rules of origin.</li>
+</ul>
+</div>
+</details>
+
+<details class="acc" id="soon">
+<summary><h2>Coming soon in this series</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<div class="cards3">
+<div style="background:#1F7A7A"><b>Rules of Origin Guide: Where Goods Are Born</b>Origin tests step by step, cumulation, certificates and declarations, and common mistakes.</div>
+<div style="background:#B7832F"><b>Customs Valuation and Brand Protection Guide</b>Transaction value, additions such as royalties, value checks and brand recordation with customs.</div>
+</div>
+</div>
+</details>
+
+<details class="acc" id="glossary">
+<summary><h2>Glossary</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<div class="gl">
+<div><b>HS:</b> Harmonized System, the WCO's international goods classification.</div>
+<div><b>Section:</b> one of 21 families of goods, numbered I to XXI.</div>
+<div><b>Chapter:</b> a 2-digit group, 01 to 97.</div>
+<div><b>Heading:</b> a 4-digit code, such as 0901.</div>
+<div><b>Subheading:</b> a 6-digit code, such as 0901.21.</div>
+<div><b>National digits:</b> extra digits each country adds beyond the shared six.</div>
+<div><b>GRI:</b> General Rules for the Interpretation of the HS, the six classification rules.</div>
+<div><b>Explanatory Notes:</b> the WCO's official interpretation of the HS.</div>
+<div><b>Advance ruling:</b> a customs decision on a code, origin or value before import.</div>
+<div><b>Customs value:</b> the value on which duty is charged.</div>
+<div><b>Origin:</b> the country where goods count as made.</div>
+<div><b>Degree of manufacture:</b> the HS order, from raw goods to complex goods.</div>
+</div>
+<a class="trn" href="HS_Training_Mohan_Ekanathan.html"><i class="ti ti-school" aria-hidden="true"></i><span><b>Test yourself: HS Code Training</b><small>Six short modules, practice classifying and a final test.</small></span><i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+<a class="trn" id="csdl" href="HS-Code-Cheat-Sheet.pdf" download="HS-Code-Cheat-Sheet.pdf" style="margin-top:10px"><i class="ti ti-file-download" aria-hidden="true"></i><span><b>Download the HS Code Cheat Sheet</b><small>One A4 page: the 21 Sections, the six rules and how a code is built (PDF).</small></span><i class="ti ti-download" aria-hidden="true"></i></a><p id="csmsg" class="cap" aria-live="polite" style="margin:6px 0 0"></p>
+</div>
+</details>
+
+
+<details class="acc" id="sources">
+<summary><h2>Sources and disclaimer</h2><span class="sb" aria-hidden="true"><span class="s">Show ▾</span><span class="h">Hide ▴</span></span></summary>
+<div class="pb">
+<ul>
+<li><a href="https://www.wcotradetools.org/en/harmonized-system">WCO Trade Tools: Harmonized System</a></li>
+<li><a href="https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2028-edition/amendments-effective-from-1-january-2028.aspx">WCO: HS 2028 amendments, effective 1 January 2028</a></li>
+<li><a href="https://www.trade.gov/feature-article/overview-harmonized-system-codes">International Trade Administration: overview of HS codes</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Harmonized_System">Wikipedia: Harmonized System</a></li>
+<li><a href="https://www.cit.uscourts.gov/sites/cit/files/17-15.pdf">US Court of International Trade: Allstar Marketing Group v. United States (2017)</a></li>
+<li><a href="https://www.wto.org/english/docs_e/legal_e/42-dval1_e.htm">WTO: Decision on cases where customs doubts the declared value</a></li>
+<li><a href="https://www.wcoomd.org/en/topics/key-issues/revenue-package/advance-rulings.aspx">WCO: Advance rulings</a></li>
+</ul>
+<p>Section and Chapter descriptions on this page are written in plain words for learning and are not the legal texts. Classification is decided by the official headings, Section and Chapter Notes and the General Rules for Interpretation. This guide is for learning only and is not advice on how to classify any product. Always confirm codes in the importing country's official tariff.</p>
+</div>
+</details>
+</main>
+
+<style>
+footer{margin-top:24px;border-top:1px solid var(--line);background:var(--card);font-size:14px;color:var(--mute)}
+footer .wrap{padding-top:18px;padding-bottom:28px}
+footer p{margin:0 0 6px}
+footer .own{color:var(--ink)}
+</style>
+<footer><div class="wrap">
+<p>Structure based on the WCO Harmonized System (HS 2022). <a href="https://www.wcotradetools.org/en/harmonized-system">wcotradetools.org</a></p>
+<p>For learning only, not for classification decisions. Always confirm codes in the importing country's official tariff.</p>
+<p class="own">© 2026 Mohan Ekanathan. All rights reserved.</p>
+<p>Independent project. Not affiliated with the WCO or any company. Icons: Tabler Icons (MIT licence).</p>
+</div></footer>
+
+<script>
+{
+const ERA={hunt:["Hunting and farming","var(--hunt)"],dig:["Digging","var(--dig)"],chem:["Chemistry","var(--chem)"],craft:["Crafts","var(--craft)"],metal:["Metals and machines","var(--metal)"],cult:["Precision to culture","var(--cult)"],nat:["Each country's lane","var(--nat)"]};
+const CH=["","Live animals","Meat and edible offal","Fish and seafood","Dairy, eggs, honey and other edible animal products","Other animal products such as hair and bones","Live plants and cut flowers","Vegetables","Fruit and nuts","Coffee, tea and spices","Cereals","Flour, malt and starch","Oil seeds, industrial plants and fodder","Gums, resins and plant extracts","Plant materials for weaving and other plant products","Animal and plant fats, oils and waxes","Prepared meat and fish","Sugar and sweets","Cocoa and chocolate","Bakery and cereal products","Prepared vegetables and fruit","Other food preparations","Drinks, spirits and vinegar","Food industry leftovers and animal feed","Tobacco and nicotine products","Salt, stone, lime and cement","Ores, slag and ash","Mineral fuels and oils","Inorganic chemicals","Organic chemicals","Pharmaceutical products","Fertilisers","Dyes, paints and inks","Essential oils, perfumes and cosmetics","Soaps, waxes and cleaning products","Proteins, glues and enzymes","Explosives, matches and fireworks","Photographic and film goods","Other chemical products","Plastics","Rubber","Raw hides, skins and leather","Leather goods, bags and travel goods","Furskins and artificial fur","Wood and wooden articles","Cork","Basketware","Wood pulp and recovered paper","Paper and paperboard","Books, newspapers and printed matter","Silk","Wool and animal hair","Cotton","Other plant fibres","Man-made filaments","Man-made staple fibres","Wadding, felt and ropes","Carpets","Special fabrics, lace and embroidery","Coated and industrial textiles","Knitted fabrics","Knitted clothing","Woven clothing","Other made-up textiles and worn clothing","Footwear","Headgear","Umbrellas and walking sticks","Feathers, artificial flowers and hair articles","Articles of stone, plaster and cement","Ceramics","Glass","Pearls, precious stones and metals, jewellery and coins","Iron and steel","Articles of iron or steel","Copper","Nickel","Aluminium","Reserved for future use","Lead","Zinc","Tin","Other base metals","Tools and cutlery","Other base-metal articles","Machinery and mechanical appliances","Electrical machinery and electronics","Railway equipment","Road vehicles","Aircraft and spacecraft","Ships and boats","Optical, measuring and medical instruments","Clocks and watches","Musical instruments","Arms and ammunition","Furniture, bedding and lamps","Toys, games and sports equipment","Other manufactured articles","Works of art, collectors' pieces and antiques"];
+const S=[
+["I",1,5,"Live animals and animal products","hunt","Hunting","ti-fish","The first trade: people hunted and herded animals before they farmed.",["Horses","Fresh fish","Milk","Honey"]],
+["II",6,14,"Plants and crops","hunt","Farming","ti-plant","Next came farming: seeds, crops, fruit and coffee beans.",["Flowers","Potatoes","Bananas","Coffee beans","Rice"]],
+["III",15,15,"Fats and oils","hunt","Pressing","ti-droplet","Pressing seeds and rendering fat was an early step from raw to processed.",["Olive oil","Sunflower oil","Beeswax"]],
+["IV",16,24,"Prepared foods, drinks and tobacco","hunt","Cooking","ti-tools-kitchen-2","Cooking and preserving turned harvests into foods and drinks.",["Sausages","Chocolate","Bread","Fruit juice","Soft drinks"]],
+["V",25,27,"Minerals and fuels","dig","Digging","ti-shovel","People dug into the earth for salt, stone, ores and fuel.",["Salt","Cement","Iron ore","Crude oil"]],
+["VI",28,38,"Chemicals","chem","Chemistry","ti-flask","Chemistry turned minerals and plants into new substances.",["Fertiliser","Paint","Soap","Medicines"]],
+["VII",39,40,"Plastics and rubber","chem","Modern chemistry","ti-bottle","Modern chemistry created plastics and processed rubber.",["Plastic pipes","Tyres"]],
+["VIII",41,43,"Hides, leather and travel goods","craft","Leatherwork","ti-briefcase","Animal skins from Section I became leather, one of the oldest crafts.",["Leather","Handbags","Suitcases"]],
+["IX",44,46,"Wood, cork and basketware","craft","Woodwork","ti-trees","Wood from forests shaped homes, tools and baskets.",["Timber","Plywood","Cork","Baskets"]],
+["X",47,49,"Paper and printed matter","craft","Writing and printing","ti-book","Wood pulp became paper, and paper carried writing and print.",["Paper","Cartons","Books"]],
+["XI",50,63,"Textiles and clothing","craft","Weaving","ti-needle-thread","Fibres were spun and woven into cloth and clothing.",["Cotton yarn","Carpets","Shirts"]],
+["XII",64,67,"Footwear, headgear and umbrellas","craft","Dressing up","ti-shoe","Made-up goods for the body: shoes, hats and umbrellas.",["Shoes","Caps","Umbrellas"]],
+["XIII",68,70,"Stone, ceramics and glass","craft","Building","ti-glass","Earth and sand were shaped and fired into stone articles, ceramics and glass.",["Tiles","Cups","Window glass"]],
+["XIV",71,71,"Precious stones, metals and jewellery","craft","Wealth","ti-diamond","Precious stones and metals stored wealth and became jewellery and coin.",["Diamonds","Gold","Jewellery"]],
+["XV",72,83,"Base metals","metal","Metal age","ti-hammer","Smelting turned the ores of Section V into iron, steel, copper and more.",["Steel pipes","Aluminium sheets","Hand tools"]],
+["XVI",84,85,"Machinery and electrical equipment","metal","Industrial revolution","ti-settings","Metal and power combined into machines and electrical equipment.",["Pumps","Engines","Mobile phones"]],
+["XVII",86,89,"Vehicles, aircraft and ships","metal","Transport","ti-car","Machines learned to move: trains, cars, aircraft and ships.",["Cars","Bicycles","Aircraft","Boats"]],
+["XVIII",90,92,"Instruments, clocks and music","cult","Precision and science","ti-microscope","Precision instruments measure, see, heal and keep time.",["Microscopes","Thermometers","Watches","Guitars"]],
+["XIX",93,93,"Arms and ammunition","cult","Defence","ti-shield","Arms and ammunition are kept in a Section of their own.",["Firearms","Ammunition"]],
+["XX",94,96,"Miscellaneous manufactured articles","cult","Comfort and leisure","ti-armchair","Everyday manufactured comforts: furniture, lamps, toys and sports gear.",["Furniture","Lamps","Toys","Pens"]],
+["XXI",97,97,"Works of art and antiques","cult","Culture","ti-palette","The journey ends with culture: works of art, collectors' pieces and antiques.",["Paintings","Stamps","Antiques over 100 years old"]]
+];
+const STOPS=S.concat([["98–99",98,99,"Each country's own lane","nat","End of the road","ti-flag","The WCO's HS stops at Chapter 97. Chapters 98 and 99 are reserved for each country's own national use.",["Varies by country"]]]);
+const $=id=>document.getElementById(id);
+const p2=n=>String(n).padStart(2,"0");
+const rng=(a,b)=>a===b?p2(a):p2(a)+"–"+p2(b);
+const IC=["","paw","meat","fish","milk","feather","flower","carrot","apple","coffee","grain","bowl","leaf-2","droplet","leaf","bottle-filled","chef-hat","candy","cookie","bread","salad","soup","glass-full","barrel","smoking","mountain","pick","gas-station","atom","test-pipe","pill","plant","brush","perfume","wash","flask-2","flame","camera","flask","bottle","wheel","texture","briefcase","paw","trees","wood","basket","recycle","notes","book","sparkles","needle","plant-2","leaf","link","layout-grid","anchor","hexagon","stars","layers-subtract","needle-thread","shirt","tie","hanger","shoe","crown","umbrella","feather","wall","cup","glass","diamond","building-factory-2","tool","coin","magnet","box","","battery","nut","box-seam","hexagon","scissors","key","settings","bolt","train","car","plane","ship","microscope","clock","music","shield","armchair","puzzle","pencil","palette","flag","flag"];
+CH[98]="Country use";CH[99]="Country use";
+const EX=[[1,"0101","Horses, asses and mules","0101.21","Pure-bred breeding horses"],[9,"0901","Coffee","0901.21","Roasted coffee, not decaffeinated"],[15,"1509","Olive oil","1509.20","Extra virgin olive oil"],[18,"1806","Chocolate","1806.32","Chocolate bars, not filled"],[27,"2709","Crude petroleum oils","2709.00","Crude petroleum"],[30,"3004","Medicines in measured doses","3004.90","Other medicines"],[40,"4011","New tyres","4011.10","Tyres for cars"],[42,"4202","Bags and cases","4202.21","Handbags of leather"],[44,"4407","Sawn wood","4407.11","Sawn pine"],[49,"4901","Printed books","4901.99","Other printed books"],[62,"6205","Men's shirts","6205.20","Men's cotton shirts"],[64,"6403","Footwear with leather uppers","6403.99","Other leather shoes"],[70,"7013","Glassware for table and kitchen","7013.37","Other drinking glasses"],[71,"7113","Jewellery","7113.19","Jewellery of gold or other precious metal"],[73,"7304","Seamless steel pipes","7304.19","Line pipe for oil and gas"],[84,"8413","Pumps for liquids","8413.70","Centrifugal pumps"],[87,"8703","Cars","8703.80","Cars with only an electric motor"],[91,"9102","Wrist-watches","9102.11","Battery watches with hands only"],[93,"9304","Other arms","9304.00","Air rifles and similar"],[95,"9503","Toys","9503.00","Toys"],[97,"9704","Postage stamps","9704.00","Postage stamps"]];
+const CHX={1:["0101","Horses, asses and mules","0101.21","Pure-bred breeding horses"],2:["0201","Beef, fresh or chilled","0201.30","Boneless beef"],3:["0302","Fish, fresh or chilled","0302.13","Pacific salmon"],4:["0409","Natural honey","0409.00","Natural honey"],5:["0504","Animal guts, bladders and stomachs","0504.00","Guts, bladders and stomachs"],6:["0603","Cut flowers","0603.11","Roses"],7:["0701","Potatoes, fresh or chilled","0701.90","Potatoes other than seed"],8:["0803","Bananas","0803.90","Bananas other than plantains"],9:["0901","Coffee","0901.21","Roasted coffee, not decaffeinated"],10:["1006","Rice","1006.30","Semi-milled or wholly milled rice"],11:["1101","Wheat or meslin flour","1101.00","Wheat or meslin flour"],12:["1201","Soya beans","1201.90","Soya beans other than seed"],13:["1301","Lac, natural gums and resins","1301.20","Gum arabic"],14:["1401","Plant materials for plaiting","1401.10","Bamboos"],15:["1509","Olive oil","1509.20","Extra virgin olive oil"],16:["1601","Sausages","1601.00","Sausages and similar products"],17:["1701","Cane or beet sugar","1701.99","Other refined sugar"],18:["1806","Chocolate","1806.32","Chocolate bars, not filled"],19:["1905","Bread, pastry, cakes and biscuits","1905.31","Sweet biscuits"],20:["2009","Fruit and vegetable juices","2009.12","Orange juice, not frozen, Brix 20 or less"],21:["2101","Coffee and tea extracts","2101.11","Coffee extracts and concentrates"],22:["2202","Sweetened or flavoured waters","2202.10","Soft drinks with added sugar or flavour"],23:["2304","Soya-bean oilcake","2304.00","Soya-bean oilcake and residues"],24:["2402","Cigars and cigarettes","2402.20","Cigarettes containing tobacco"],25:["2523","Cement","2523.29","Other Portland cement"],26:["2601","Iron ores","2601.11","Iron ore, not agglomerated"],27:["2709","Crude petroleum oils","2709.00","Crude petroleum"],28:["2804","Hydrogen, rare gases and other non-metals","2804.40","Oxygen"],29:["2905","Acyclic alcohols","2905.11","Methanol"],30:["3004","Medicines in measured doses","3004.90","Other medicines"],31:["3102","Nitrogen fertilisers","3102.10","Urea"],32:["3208","Paints and varnishes, non-aqueous","3208.10","Based on polyesters"],33:["3303","Perfumes and toilet waters","3303.00","Perfumes and toilet waters"],34:["3401","Soap","3401.11","Toilet soap"],35:["3506","Prepared glues and adhesives","3506.10","Glues for retail sale"],36:["3604","Fireworks and signal flares","3604.10","Fireworks"],37:["3707","Photographic chemical preparations","3707.90","Other photographic preparations"],38:["3808","Insecticides, fungicides and disinfectants","3808.91","Insecticides"],39:["3917","Plastic tubes, pipes and fittings","3917.23","Rigid PVC pipes"],40:["4011","New tyres","4011.10","Tyres for cars"],41:["4107","Bovine leather, further prepared","4107.11","Full grain leather, unsplit"],42:["4202","Bags and cases","4202.21","Handbags of leather"],43:["4303","Articles of furskin","4303.10","Fur clothing and accessories"],44:["4407","Sawn wood","4407.11","Sawn pine"],45:["4503","Articles of natural cork","4503.10","Corks and stoppers"],46:["4602","Basketwork","4602.11","Basketwork of bamboo"],47:["4707","Recovered paper","4707.10","Unbleached kraft paper or board"],48:["4819","Cartons and boxes","4819.10","Corrugated cartons and boxes"],49:["4901","Printed books","4901.99","Other printed books"],50:["5007","Woven silk fabrics","5007.20","Fabrics with 85% or more silk"],51:["5101","Wool, not carded","5101.11","Shorn greasy wool"],52:["5201","Raw cotton","5201.00","Cotton, not carded or combed"],53:["5303","Jute","5303.10","Raw or retted jute"],54:["5401","Sewing thread of man-made filaments","5401.10","Of synthetic filaments"],55:["5503","Synthetic staple fibres","5503.20","Polyester staple fibres"],56:["5607","Twine, cordage and ropes","5607.49","Other ropes of polyethylene or polypropylene"],57:["5701","Knotted carpets","5701.10","Of wool or fine animal hair"],58:["5804","Tulles and lace","5804.10","Tulles and net fabrics"],59:["5903","Fabrics coated with plastics","5903.10","Coated with PVC"],60:["6006","Other knitted fabrics","6006.22","Of cotton, dyed"],61:["6105","Men's or boys' shirts, knitted","6105.10","Of cotton"],62:["6205","Men's or boys' shirts","6205.20","Of cotton"],63:["6302","Bed, table, toilet and kitchen linen","6302.60","Cotton terry towels"],64:["6403","Footwear with leather uppers","6403.99","Other leather shoes"],65:["6505","Hats, knitted or of textile","6505.00","Hats and caps"],66:["6601","Umbrellas","6601.91","With a telescopic shaft"],67:["6702","Artificial flowers","6702.10","Of plastics"],68:["6802","Worked monumental or building stone","6802.21","Marble and travertine, simply cut"],69:["6907","Ceramic tiles","6907.21","Tiles with water absorption of 0.5% or less"],70:["7013","Glassware for table and kitchen","7013.37","Other drinking glasses"],71:["7113","Jewellery","7113.19","Jewellery of gold or other precious metal"],72:["7214","Bars and rods of iron or steel","7214.20","Reinforcing bars with deformations"],73:["7304","Seamless steel pipes","7304.19","Line pipe for oil and gas"],74:["7408","Copper wire","7408.11","Refined copper wire, over 6 mm"],75:["7502","Unwrought nickel","7502.10","Nickel, not alloyed"],76:["7601","Unwrought aluminium","7601.10","Aluminium, not alloyed"],78:["7801","Unwrought lead","7801.10","Refined lead"],79:["7901","Unwrought zinc","7901.11","Zinc, 99.99% or more"],80:["8001","Unwrought tin","8001.10","Tin, not alloyed"],81:["8108","Titanium","8108.20","Unwrought titanium and powders"],82:["8205","Hand tools","8205.20","Hammers and sledge hammers"],83:["8301","Padlocks and locks","8301.10","Padlocks"],84:["8413","Pumps for liquids","8413.70","Centrifugal pumps"],85:["8517","Telephones and network equipment","8517.13","Smartphones"],86:["8601","Rail locomotives on external power","8601.10","Powered from an external electricity source"],87:["8703","Cars","8703.80","Cars with only an electric motor"],88:["8802","Aircraft","8802.40","Aeroplanes over 15,000 kg"],89:["8901","Ships and boats for people or goods","8901.90","Other cargo vessels"],90:["9018","Medical instruments","9018.31","Syringes"],91:["9102","Wrist-watches","9102.11","Battery watches with hands only"],92:["9202","Other string instruments","9202.90","Guitars and similar"],93:["9304","Other arms","9304.00","Air rifles and similar"],94:["9403","Other furniture","9403.30","Wooden office furniture"],95:["9503","Toys","9503.00","Toys"],96:["9608","Ball-point pens","9608.10","Ball-point pens"],97:["9704","Postage stamps","9704.00","Postage stamps"]};
+
+const SCOL=["#9A8B74","#4F7D3A","#8A9A2F","#C08A2E","#B5532F","#7A5C45","#1F7A7A","#2F6FA8","#8B4A2B","#5E7F3A","#6B5FA0","#B0456A","#3F5B7A","#2E8F86","#A67C1E","#5D6B78","#1F3A5F","#C0392B","#6B4C7A","#3B4A3F","#D07A2C","#8E3B5F","#6E7377"];
+const LV=["#1F3A5F","#1F7A7A","#B7832F","#6B4C7A"];
+const EC={hunt:"#4F7D3A",dig:"#B7832F",chem:"#1F7A7A",craft:"#A65A3A",metal:"#4A6178",cult:"#6B4C7A",nat:"#8A8A8A",dawn:"#9A8B74"};
+const ALL=[["",0,0,"The beginning","dawn","Before trade","ti-sunrise","",[]]].concat(STOPS);
+const STEP=520,X0=260,G=250,H=300;
+const world=$("world"),stage=$("stage"),man=$("man");
+const XS=ALL.map((_,i)=>X0+i*STEP+(i>0?260:0));const W=XS[XS.length-1]+2200;
+world.setAttribute("width",W);world.setAttribute("height",H);world.setAttribute("viewBox",`0 0 ${W} ${H}`);
+const R=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const E=(x,y,a,b,f)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"/>`;
+const P=(pts,f)=>`<polygon points="${pts}" fill="${f}"/>`;
+const L=(d,s,w=2)=>`<path d="${d}" stroke="${s}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+const g=G;
+const tree=(x,s=1,fr)=>R(x-4*s,g-44*s,8*s,44*s,"#6B4A2E")+C(x,g-58*s,24*s,"#5E8C46")+C(x-14*s,g-46*s,15*s,"#6F9E52")+(fr?[[-8,-62],[8,-52],[-2,-44],[14,-66],[-16,-48]].map(([a,b])=>C(x+a*s,g+b*s,3.5*s,fr)).join(""):"");
+const SC=[
+x=>C(x+140,g-10,46,"#F2A65A")+C(x+140,g-10,30,"#F7C97A")+P(`${x-330},${g} ${x-200},${g-60} ${x-60},${g}`,"#B9A88E")+P(`${x+60},${g} ${x+220},${g-50} ${x+360},${g}`,"#C9B89C")+E(x-150,g-4,18,8,"#8C7A66")+E(x+90,g-3,12,6,"#8C7A66"),
+x=>{const cow=(cx)=>E(cx,g-30,30,16,"#F5F1EA")+C(cx-10,g-34,6,"#2B2622")+C(cx+12,g-26,5,"#2B2622")+R(cx-24,g-18,5,18,"#F5F1EA")+R(cx+18,g-18,5,18,"#F5F1EA")+E(cx+34,g-40,10,8,"#F5F1EA")+E(cx+40,g-37,5,4,"#E8A0A0")+L(`M${cx+30} ${g-48}l-4 -6M${cx+38} ${g-48}l3 -6`,"#8C7A66");
+const sheep=(cx)=>[0,10,20].map(k=>C(cx+k,g-22,10,"#EDEAE4")).join("")+C(cx+28,g-26,6,"#3B3632")+R(cx+2,g-14,3,14,"#3B3632")+R(cx+18,g-14,3,14,"#3B3632");
+return cow(x-250)+sheep(x-150)+E(x+150,g-6,70,10,"#6FA8C9")+`<path d="M${x+130} ${g-8}q8-6 16 0q-8 6-16 0l-6 -4v8z" fill="#E07B39"/>`+R(x+240,g-40,4,40,"#6B4A2E")+E(x+242,g-52,16,18,"#E2B13C")+L(`M${x+228} ${g-56}h28M${x+228} ${g-46}h28`,"#A8801F")+C(x+262,g-66,2.5,"#2B2622")},
+x=>tree(x-250,1,"#D94B3B")+[0,1,2,3,4,5].map(k=>L(`M${x-170+k*14} ${g}v-26m0 8l-6-7m6 3l6-7`,"#C9A43A",2.5)).join("")+[0,1,2,3].map(k=>`<path d="M${x+120+k*24} ${g}q-6-14 0-20q6 6 0 20" fill="#4F8A3A"/>`+P(`${x+116+k*24},${g} ${x+124+k*24},${g} ${x+120+k*24},${g+10}`,"#E07B39")).join("")+R(x+226,g-36,6,36,"#6B4A2E")+C(x+229,g-44,20,"#3F6E33")+[[-8,-48],[6,-40],[10,-54],[-4,-36]].map(([a,b])=>C(x+229+a,g+b,3,"#B3261E")).join(""),
+x=>tree(x-240,1.1,"#3B4A2A").replace(/#5E8C46/g,"#8EA07A").replace(/#6F9E52/g,"#9DB08A")+R(x+120,g-80,10,80,"#7E5427")+R(x+190,g-80,10,80,"#7E5427")+R(x+116,g-86,88,10,"#6B4A2E")+R(x+150,g-76,20,40,"#A8A29A")+R(x+130,g-36,60,14,"#7E5427")+[0,1,2].map(k=>`<path d="M${x+232+k*26} ${g}q-12-14-6-30h12q6 16-6 30z" fill="#C2703D"/>`+R(x+229+k*26,g-34,6,6,"#C2703D")).join(""),
+x=>R(x-300,g-70,130,70,"#E3D2B4")+[0,1,2,3,4].map(k=>R(x-300+k*26,g-86,26,16,k%2?"#F5EFE3":"#B3261E")).join("")+R(x-280,g-50,40,50,"#6B4A2E")+`<path d="M${x+130} ${g}v-30a40 34 0 0 1 80 0v30z" fill="#B9825A"/><path d="M${x+150} ${g}v-18a20 18 0 0 1 40 0v18z" fill="#F2A65A"/>`+E(x+240,g-8,18,8,"#C98B47")+E(x+270,g-8,14,7,"#C98B47")+[0,1,2].map(k=>R(x-220+k*14,g-28,9,28,["#E07B39","#B3261E","#6F9E52"][k],3)).join(""),
+x=>P(`${x-320},${g} ${x-260},${g-60} ${x-200},${g}`,"#F4F1EC")+P(`${x-200},${g} ${x-110},${g-130} ${x},${g}`,"#8C7A66")+`<path d="M${x-130} ${g}v-30a18 18 0 0 1 36 0v30z" fill="#2E2620"/>`+R(x-170,g-20,30,14,"#6B6F75")+C(x-164,g-4,5,"#2E2620")+C(x-146,g-4,5,"#2E2620")+P(`${x+200},${g} ${x+230},${g-120} ${x+260},${g}`,"none").replace('fill="none"','fill="none" stroke="#4A4F55" stroke-width="4"')+L(`M${x+210} ${g-40}h40M${x+218} ${g-80}h24`,"#4A4F55",3)+R(x+120,g-30,40,30,"#2B2622",4),
+x=>R(x-300,g-90,120,90,"#DDE4E6")+R(x-290,g-74,22,18,"#1F7A7A")+R(x-250,g-74,22,18,"#1F7A7A")+R(x-210,g-74,22,18,"#1F7A7A")+`<path d="M${x+130} ${g-80}h20v24l22 50h-64l22-50z" fill="#E6F2F2" stroke="#1F7A7A" stroke-width="3"/><path d="M${x+116} ${g-14}h68l-6-14h-56z" fill="#5FB3A8"/>`+[0,1].map(k=>R(x+210+k*36,g-40,32,40,"#E8DCC4",6)+R(x+214+k*36,g-26,24,8,"#4F7D3A")).join("")+R(x-150,g-24,24,24,"#B3261E",3),
+x=>[0,1,2,3].map(k=>`<ellipse cx="${x-240}" cy="${g-10-k*16}" rx="34" ry="9" fill="#2B2622"/><ellipse cx="${x-240}" cy="${g-10-k*16}" rx="16" ry="4" fill="#6B6F75"/>`).join("")+[0,1,2].map(k=>`<circle cx="${x+150+k*40}" cy="${g-20}" r="20" fill="none" stroke="#E0E0E0" stroke-width="7"/>`).join("")+R(x-170,g-30,10,30,"#6FA8C9",4)+R(x-154,g-36,10,36,"#9DD3B4",4),
+x=>R(x-320,g-80,6,80,"#6B4A2E")+R(x-160,g-80,6,80,"#6B4A2E")+R(x-320,g-82,166,5,"#6B4A2E")+[0,1,2].map(k=>`<path d="M${x-304+k*50} ${g-76}q20 0 34 6l-2 40q-14 6-30 0z" fill="#A9784A"/>`).join("")+`<path d="M${x+140} ${g-40}h44l6 40h-56z" fill="#8A5A34"/><path d="M${x+150} ${g-40}q12-18 24 0" stroke="#5E3E24" stroke-width="3" fill="none"/>`+R(x+220,g-50,56,50,"#6E3326",5)+R(x+240,g-58,16,8,"#2B2622",2),
+x=>[0,1,2,3,4,5].map((k)=>{const r=[0,0,0,1,1,2][k],c=[0,1,2,0.5,1.5,1][k];return C(x-300+c*34,g-16-r*30,15,"#B98A5A")+C(x-300+c*34,g-16-r*30,9,"#D9B48A")}).join("")+[0,1,2,3].map(k=>R(x+130,g-8-k*8,120,7,k%2?"#D9B48A":"#C69C6D")).join("")+C(x+280,g-46,22,"#C9CDD2")+L(`M${x+262} ${g-46}h36M${x+280} ${g-64}v36`,"#8A8F95",2)+`<path d="M${x-160} ${g}l-8-30h46l-8 30z" fill="#C9A15C"/>`+L(`M${x-166} ${g-22}h40M${x-164} ${g-12}h36`,"#9E7A3C"),
+x=>[0,1,2].map(k=>R(x-310+k*44,g-60,36,60,"#F5F1EA",4)+E(x-292+k*44,g-60,18,5,"#E3DCCF")).join("")+R(x+120,g-60,90,60,"#4A4F55",4)+C(x+145,g-30,14,"#2B2622")+C(x+185,g-30,14,"#2B2622")+R(x+214,g-8,70,8,"#F5F1EA")+[0,1,2].map(k=>R(x+222+k*18,g-38-k*6,46,8,["#B3261E","#1F3A5F","#4F7D3A"][k])).join(""),
+x=>R(x-320,g-90,8,90,"#7E5427")+R(x-200,g-90,8,90,"#7E5427")+R(x-320,g-94,128,8,"#7E5427")+[0,1,2,3,4,5,6].map(k=>L(`M${x-306+k*16} ${g-86}v52`,"#E8DCC4",1.5)).join("")+R(x-312,g-36,112,10,"#C2703D")+[0,1].map(k=>R(x+120+k*46,g-40,40,40,"#F5F1EA",6)+L(`M${x+120+k*46} ${g-20}h40`,"#C9C0B0")).join("")+L(`M${x+220} ${g-90}h120`,"#6B6F75",2)+`<path d="M${x+236} ${g-90}h28l4 10h-6v26h-24v-26h-6z" fill="#1F3A5F"/><path d="M${x+290} ${g-90}h28l4 10h-6v26h-24v-26h-6z" fill="#B3261E"/>`,
+x=>R(x-320,g-90,150,90,"#E3D2B4")+[0,1,2,3,4,5].map(k=>R(x-320+k*25,g-104,25,14,k%2?"#F5EFE3":"#6B4C7A")).join("")+R(x-306,g-74,120,40,"#BFD6E2")+`<path d="M${x-296} ${g-40}h26q4-10-6-12h-20z" fill="#6E3326"/><path d="M${x-256} ${g-40}h26q4-10-6-12h-20z" fill="#2B2622"/>`+E(x-212,g-50,14,4,"#B7832F")+R(x-220,g-60,16,10,"#B7832F",3)+`<path d="M${x+170} ${g-70}a40 26 0 0 1 80 0z" fill="#B3261E"/>`+L(`M${x+210} ${g-70}v66q0 6-6 6`,"#2B2622",3),
+x=>`<path d="M${x-320} ${g}v-40a50 50 0 0 1 100 0v40z" fill="#A65A3A"/>`+R(x-280,g-40,20,40,"#F2A65A")+R(x-236,g-110,14,30,"#7E5427")+[0,1,2,3].map(r=>[0,1,2].map(c=>R(x-200+c*24+(r%2)*12,g-12-r*12,22,10,"#B5533A")).join("")).join("")+`<path d="M${x+130} ${g}q-16-30 0-44h20q16 14 0 44z" fill="#C2703D"/>`+R(x+190,g-90,80,70,"#9FC9DE")+L(`M${x+230} ${g-90}v70M${x+190} ${g-55}h80`,"#F5F1EA",4)+L(`M${x+200} ${g-80}l20 20`,"#FFFFFF",2),
+x=>R(x-320,g-90,140,90,"#2B2622")+R(x-310,g-80,120,50,"#F3E3B0")+[0,1,2].map(k=>P(`${x-300+k*40},${g-44} ${x-292+k*40},${g-56} ${x-276+k*40},${g-56} ${x-268+k*40},${g-44} ${x-284+k*40},${g-34}`,["#7FC8E8","#E86A8A","#9DE0B0"][k])).join("")+[0,1,2].map(k=>P(`${x+130+k*20},${g-k*12} ${x+190+k*20},${g-k*12} ${x+180+k*20},${g-12-k*12} ${x+140+k*20},${g-12-k*12}`,"#E2B13C")).join("")+`<circle cx="${x+260}" cy="${g-20}" r="14" fill="none" stroke="#E2B13C" stroke-width="5"/>`+P(`${x+254},${g-34} ${x+260},${g-44} ${x+266},${g-34}`,"#7FC8E8"),
+x=>R(x-300,g-130,50,130,"#5D6B78")+`<path d="M${x-300} ${g-130}q25-16 50 0" fill="#4A5560"/>`+R(x-288,g-60,26,30,"#F2A65A")+C(x-276,g-150,12,"#C7CDD2")+C(x-262,g-168,16,"#DDE1E4")+[0,1,2].map(k=>R(x-220,g-10-k*12,90,10,"#8A949E")+R(x-220,g-12-k*12,90,3,"#5D6B78")).join("")+[0,1,2,3,4,5].map(k=>{const r=k<3?0:k<5?1:2,c=k<3?k:k<5?k-2.5:1;return `<circle cx="${x+150+c*28}" cy="${g-14-r*24}" r="12" fill="#8A949E"/><circle cx="${x+150+c*28}" cy="${g-14-r*24}" r="6" fill="#4A5560"/>`}).join(""),
+x=>`<g transform="translate(${x-260} ${g-60})"><circle r="40" fill="#7D8A96"/><circle r="14" fill="#4A5560"/>${[0,45,90,135,180,225,270,315].map(a=>`<rect x="-8" y="-52" width="16" height="16" fill="#7D8A96" transform="rotate(${a})"/>`).join("")}</g>`+R(x+120,g-40,60,40,"#1F7A7A",8)+C(x+150,g-20,12,"#5FB3A8")+R(x+180,g-30,40,10,"#6B6F75")+L(`M${x+260} ${g}l20-150l20 150M${x+266} ${g-40}h28M${x+272} ${g-90}h16M${x+256} ${g-120}h48`,"#4A4F55",3)+L(`M${x+304} ${g-120}q60 20 120 0`,"#4A4F55",1.5),
+x=>R(x-320,g-6,200,4,"#6B4A2E")+R(x-310,g-50,90,40,"#B3261E",6)+R(x-300,g-44,20,14,"#BFD6E2")+R(x-272,g-44,20,14,"#BFD6E2")+R(x-216,g-44,60,34,"#4A6178",4)+C(x-290,g-8,7,"#2B2622")+C(x-240,g-8,7,"#2B2622")+C(x-190,g-8,7,"#2B2622")+`<path d="M${x+120} ${g-30}q10-24 40-24h40q20 0 30 24z" fill="#1F7A7A"/>`+R(x+110,g-30,130,20,"#1F7A7A",8)+C(x+140,g-8,9,"#2B2622")+C(x+212,g-8,9,"#2B2622")+`<path d="M${x+200} ${g-200}h70l16-10h8l-8 14h20l6-6h6l-4 10l4 10h-6l-6-6h-20l8 14h-8l-16-10h-70z" fill="#F5F1EA" stroke="#8A949E"/>`+E(x+300,g+20,60,6,"#6FA8C9")+`<path d="M${x+270} ${g-10}h80l-10 14h-60z" fill="#4A5560"/>`+R(x+296,g-30,24,20,"#F5F1EA"),
+x=>`<path d="M${x-320} ${g}v-60a50 50 0 0 1 100 0v60z" fill="#E3DCCF"/>`+`<rect x="${x-280}" y="${g-140}" width="16" height="70" fill="#4A4F55" transform="rotate(30 ${x-272} ${g-100})"/>`+R(x+130,g-170,50,170,"#C9B89C")+P(`${x+124},${g-170} ${x+155},${g-200} ${x+186},${g-170}`,"#6B4C7A")+C(x+155,g-136,18,"#F5F1EA")+L(`M${x+155} ${g-136}v-12M${x+155} ${g-136}l9 5`,"#2B2622",2)+`<path d="M${x+220} ${g-40}h80q20 0 20 20v4h-100z" fill="#2B2622"/>`+R(x+226,g-16,4,16,"#2B2622")+R(x+306,g-16,4,16,"#2B2622"),
+x=>R(x-320,g-90,220,90,"#A8A29A")+[0,1,2,3,4,5,6].map(k=>R(x-320+k*32,g-104,20,14,"#A8A29A")).join("")+`<path d="M${x-230} ${g-74}h40v26q0 18-20 26q-20-8-20-26z" fill="#1F3A5F"/>`+`<path d="M${x-222} ${g-66}h24v16q0 10-12 16q-12-6-12-16z" fill="#E2B13C"/>`+R(x-226,g-30,32,30,"#5E554C",10),
+x=>`<path d="M${x-320} ${g-20}v-30q0-10 10-10h100q10 0 10 10v30z" fill="#6B4C7A"/>`+R(x-326,g-30,140,26,"#7E5C8C",6)+R(x-316,g-6,8,6,"#2B2622")+R(x-206,g-6,8,6,"#2B2622")+R(x-160,g-110,4,110,"#4A4F55")+P(`${x-176},${g-110} ${x-140},${g-110} ${x-150},${g-136} ${x-166},${g-136}`,"#E2B13C")+[[0,0,"#B3261E"],[28,0,"#1F3A5F"],[14,-26,"#4F7D3A"]].map(([a,b,c])=>R(x+130+a,g-26+b,26,26,c,3)).join("")+C(x+240,g-18,18,"#F5F1EA")+L(`M${x+222} ${g-18}h36M${x+240} ${g-36}v36`,"#2B2622",2),
+x=>R(x-320,g-110,200,110,"#E8DCC4")+P(`${x-330},${g-110} ${x-220},${g-150} ${x-110},${g-110}`,"#D6C7A8")+[0,1,2,3].map(k=>R(x-306+k*50,g-100,12,100,"#F5EFE3")).join("")+R(x+130,g-120,4,120,"#6B4A2E")+R(x+180,g-120,4,120,"#6B4A2E")+R(x+120,g-130,80,70,"#B7832F")+R(x+128,g-122,64,54,"#8FB3C9")+C(x+170,g-104,10,"#F2C75C")+P(`${x+128},${g-68} ${x+152},${g-96} ${x+176},${g-68}`,"#4F7D3A")+R(x+220,g-90,70,56,"#7E5427")+R(x+226,g-84,58,44,"#E07B39")+C(x+255,g-62,12,"#6B4C7A"),
+x=>R(x-300,g-110,12,110,"#6B6F75")+R(x-100,g-110,12,110,"#6B6F75")+R(x-300,g-118,212,12,"#8A8A8A")+[0,1,2,3,4,5,6,7].map(k=>R(x-282+k*22,g-70,14,10,k%2?"#F2B705":"#2B2622")).join("")+[0,1,2].map(k=>R(x+140+k*60,g-120,4,120,"#6B6F75")+`<path d="M${x+144+k*60} ${g-118}h36v24h-36z" fill="${["#F5F1EA","#E3D2B4","#DDE4E6"][k]}" stroke="#8A8A8A"/>`).join("")
+];
+const SN=["","Live animals","Plants","Fats and oils","Prepared foods","Minerals","Chemicals","Plastics, rubber","Leather","Wood","Paper","Textiles","Footwear, hats","Stone, glass","Jewellery","Base metals","Machinery","Vehicles","Instruments","Arms","Misc. goods","Art, antiques","Country use"];
+world.innerHTML=`<rect x="0" y="${G}" width="${W}" height="${H-G}" fill="#CDBB98"/><rect x="0" y="${G}" width="${W}" height="4" fill="#000" opacity=".12"/>`+ALL.map((s,i)=>{const x=XS[i],c=SCOL[i],x0=i?(XS[i-1]+XS[i])/2:0,x1=i<ALL.length-1?(XS[i]+XS[i+1])/2:W;
+const sign=i===0?"":`<rect x="${x-118}" y="${G-80}" width="6" height="80" fill="#6B4A2E"/><g id="b${i}" class="sgp"><rect x="${x-190}" y="${G-168}" width="150" height="92" rx="8" fill="${c}" stroke="#F5EFE3" stroke-width="2"/><text x="${x-115}" y="${G-139}" text-anchor="middle" style="font:600 21px Lexend,sans-serif;fill:#F5EFE3">${i<22?"Section "+s[0]:"Ch. 98–99"}</text><text x="${x-115}" y="${G-114}" text-anchor="middle" style="font:500 18px Inter,sans-serif;fill:#F5EFE3">${SN[i]}</text><text x="${x-115}" y="${G-91}" text-anchor="middle" style="font:400 15px Inter,sans-serif;fill:#F5EFE3;opacity:.9">${i<22?"Chapters "+rng(s[1],s[2]):"Each country"}</text></g>`;
+return `<g class="stg" id="g${i}"><ellipse cx="${x}" cy="${G+10}" rx="${STEP*.7}" ry="70" fill="${c}" opacity=".16"/><g transform="translate(${x} ${G}) scale(.82) translate(${-x} ${-G})">${SC[i](x)}</g><rect x="${x0}" y="${G}" width="${x1-x0}" height="${H-G}" fill="${c}"/><rect x="${x0}" y="${G}" width="${x1-x0}" height="4" fill="#000" opacity=".12"/>${sign}</g>`}).join("");
+const STG=ALL.map((_,i)=>$("g"+i));
+const SK="#B9825A",HAIR="#2B1E16";
+const HAT={
+wrap:`<path d="M20 9q10-13 20 0l1 3h-22z" fill="#E8DCC0"/><path d="M21 10h19" stroke="#B9A57E" stroke-width="1.5"/><path d="M40 9q5 4 3 12" stroke="#E8DCC0" stroke-width="3" fill="none"/>`,
+band:`<path d="M22 5l17 -2" stroke="#7FB3A6" stroke-width="2.2"/>`,
+straw:`<ellipse cx="30" cy="6" rx="15" ry="3" fill="#D9B55A"/><rect x="23" y="-2" width="14" height="8" rx="3" fill="#D9B55A"/><rect x="23" y="3" width="14" height="2" fill="#9C4A35"/>`,
+chef:`<rect x="23" y="-4" width="15" height="9" fill="#FFFFFF"/><circle cx="25" cy="-5" r="5" fill="#FFFFFF"/><circle cx="31" cy="-8" r="6" fill="#FFFFFF"/><circle cx="37" cy="-5" r="5" fill="#FFFFFF"/>`,
+miner:`<path d="M20 8A10 9 0 0 1 40 8Z" fill="#F2B705"/><rect x="19" y="7" width="23" height="3" rx="1.5" fill="#D99E00"/><circle cx="38" cy="3" r="3" fill="#FFF6C9" stroke="#8A6A00"/>`,
+hard:`<path d="M20 8A10 9 0 0 1 40 8Z" fill="#F5F5F5"/><rect x="19" y="7" width="23" height="3" rx="1.5" fill="#D0D0D0"/>`,
+goggles:`<rect x="21" y="3" width="19" height="3" fill="#2B2622"/><circle cx="31" cy="4" r="3.5" fill="#9FD3E6" stroke="#2B2622"/><circle cx="38" cy="4" r="3.5" fill="#9FD3E6" stroke="#2B2622"/>`,
+flat:`<path d="M21 6q9-7 19 0l4 2h-23z" fill="#5E554C"/>`,
+peak:`<path d="M21 7q9-9 19 0z" fill="#1F2E45"/><rect x="21" y="6" width="22" height="3" rx="1.5" fill="#111A28"/><circle cx="30" cy="3" r="1.6" fill="#E2B13C"/>`,
+bowler:`<ellipse cx="30" cy="6" rx="12" ry="2.5" fill="#2B2622"/><path d="M23 6q0-10 7-10q7 0 7 10z" fill="#2B2622"/>`,
+mask:`<path d="M20 9q10-14 20 0z" fill="#5D6166"/><rect x="22" y="-2" width="16" height="6" rx="2" fill="#7D8287"/>`,
+eye:`<circle cx="36" cy="12" r="2.6" fill="#2B2622"/>`
+};
+const R0={top:"#6F8F3A",pants:"#7A5A3A",shoe:"#4A3322",sleeve:null,fore:SK,hat:"",ex:"",prop:"",beard:0};
+const ROLE=[
+{top:"#7A5236",pants:SK,shoe:"#8B5E3C",sleeve:SK,hat:"band",beard:1,ex:`<path d="M16 24Q31 16 46 24L48 52L42 48L36 54L30 48L24 54L18 48L12 52Z" fill="#C9A27A"/><path d="M20 62L24 66L28 62L32 66L36 62L40 66L42 62" stroke="#5E3E24" stroke-width="1.5" fill="none"/>`,prop:`<rect x="34" y="-50" width="3" height="112" fill="#7E5427"/><path d="M35.5 -60l-5 11h10z" fill="#8C8F92"/>`},
+{top:"#B58A55",pants:"#6E5A44",shoe:"#5E3E24",sleeve:"#B58A55",hat:"wrap",beard:1,ex:`<rect x="19" y="44" width="22" height="3.5" fill="#5E3E24"/><g transform="translate(44 88)"><ellipse cx="9" cy="8" rx="10" ry="6.5" fill="#F4F0E6" stroke="#CFC6B3"/><circle cx="19" cy="4" r="4" fill="#3B3430"/><rect x="3" y="12" width="2" height="7" fill="#3B3430"/><rect x="13" y="12" width="2" height="7" fill="#3B3430"/></g>`,prop:`<path d="M35 64V-38q0-12-9-10" stroke="#7E5427" stroke-width="3" fill="none" stroke-linecap="round"/>`},
+{hat:"straw",ex:`<rect x="19" y="54" width="22" height="4" fill="#4A3322"/>`,prop:`<path d="M24 58h14l-2 12h-10z" fill="#C9A15C"/><circle cx="27" cy="57" r="3" fill="#D94B3B"/><circle cx="33" cy="56" r="3" fill="#E07B39"/><circle cx="30" cy="54" r="2.6" fill="#6F9E52"/>`},
+{hat:"straw",ex:`<rect x="19" y="54" width="22" height="4" fill="#4A3322"/>`,prop:`<path d="M27 58q-6 10 0 18h8q6-8 0-18z" fill="#C2703D"/><rect x="28" y="54" width="6" height="5" fill="#C2703D"/>`},
+{top:"#F5F5F5",pants:"#8A8F95",sleeve:"#F5F5F5",hat:"chef",ex:`<rect x="21" y="34" width="18" height="32" rx="3" fill="#FFFFFF" stroke="#D0D0D0"/>`,prop:`<rect x="18" y="56" width="26" height="3" fill="#8A6A48"/><ellipse cx="25" cy="54" rx="5" ry="3" fill="#C98B47"/><ellipse cx="36" cy="54" rx="5" ry="3" fill="#C98B47"/>`},
+{top:"#B7832F",pants:"#3E3A36",sleeve:"#B7832F",hat:"miner",ex:`<rect x="19" y="46" width="22" height="3" fill="#F2B705"/>`,prop:`<rect x="29" y="40" width="3" height="30" fill="#7E5427" transform="rotate(30 30 57)"/><path d="M18 42q14-8 26 4l-3 2q-10-9-21-3z" fill="#6B6F75" transform="rotate(30 30 57)"/>`},
+{top:"#FFFFFF",pants:"#3E3A36",sleeve:"#FFFFFF",hat:"goggles",ex:`<path d="M19 30h22v48h-22z" fill="#FFFFFF" stroke="#D0D0D0"/><path d="M30 26v30" stroke="#D0D0D0"/>`,prop:`<path d="M28 50h5v7l5 10h-15l5-10z" fill="#9DD3B4" stroke="#1F7A7A"/>`},
+{top:"#7D8A96",pants:"#7D8A96",sleeve:"#7D8A96",fore:"#2B2622",hat:"hard",ex:`<rect x="19" y="46" width="22" height="3" fill="#5D6B78"/>`,prop:`<circle cx="31" cy="62" r="9" fill="none" stroke="#2B2622" stroke-width="5"/>`},
+{top:"#E8DCC4",pants:"#3E3A36",ex:`<rect x="21" y="34" width="18" height="32" rx="3" fill="#7A4D2B"/>`,prop:`<rect x="22" y="58" width="18" height="13" rx="2" fill="#8A5A34"/><path d="M27 58q4-6 8 0" stroke="#5E3E24" stroke-width="2" fill="none"/>`},
+{top:"#B3261E",pants:"#3E5C8A",sleeve:"#B3261E",hat:"",ex:`<path d="M19 32h22M19 40h22M19 48h22M26 24v38M34 24v38" stroke="#7A1A14" stroke-width="1.2"/><rect x="-6" y="20" width="56" height="6" fill="#D9B48A" transform="rotate(-12 22 23)"/>`},
+{top:"#E8DCC4",pants:"#3E3A36",hat:"flat",ex:`<path d="M19 30l11 6l11-6v32h-22z" fill="#5E554C"/>`,prop:`<rect x="24" y="54" width="14" height="10" fill="#1F3A5F"/><rect x="25" y="55" width="12" height="2" fill="#F5EFE3"/>`},
+{top:"#F5EFE3",pants:"#5E554C",ex:`<path d="M24 24v26M36 24v26" stroke="#F2B705" stroke-width="2.5" stroke-dasharray="2 2"/>`},
+{top:"#2B2622",pants:"#2B2622",sleeve:"#2B2622",hat:"bowler",ex:`<polygon points="25,24 30,36 35,24" fill="#F5F5F5"/><path d="M30 26v6" stroke="#B3261E" stroke-width="2"/>`,prop:`<rect x="30" y="40" width="2.5" height="36" fill="#2B2622"/><path d="M27 56l4-16l4 16z" fill="#1F3A5F"/>`},
+{top:"#E8DCC4",pants:"#5E554C",ex:`<rect x="21" y="34" width="18" height="32" rx="3" fill="#C2703D"/><circle cx="26" cy="44" r="1.5" fill="#E8DCC4"/>`,prop:`<path d="M27 56q-7 8 0 16h8q7-8 0-16z" fill="#2F7E9E"/><rect x="28" y="52" width="6" height="5" fill="#2F7E9E"/>`},
+{top:"#F5EFE3",pants:"#2B2622",hat:"eye",ex:`<path d="M19 30l11 6l11-6v32h-22z" fill="#6B4C7A"/>`,prop:`<rect x="25" y="56" width="12" height="9" rx="2" fill="#6B4C7A"/><path d="M29 58l2-2l2 2l-2 3z" fill="#7FC8E8"/>`},
+{top:"#2F5F9E",pants:"#2F5F9E",sleeve:"#2F5F9E",fore:"#3B3632",hat:"mask",ex:`<rect x="22" y="30" width="3" height="26" fill="#1E4577"/><rect x="35" y="30" width="3" height="26" fill="#1E4577"/><rect x="19" y="46" width="22" height="3" fill="#F2B705"/>`},
+{top:"#3E5C8A",pants:"#3E3A36",hat:"hard",ex:`<path d="M19 26h22v34h-22z" fill="#F2D33C"/><path d="M19 40h22M19 48h22" stroke="#E0E0E0" stroke-width="2.5"/>`,prop:`<path d="M30 56l10 -8" stroke="#8A8F95" stroke-width="3"/><circle cx="41" cy="47" r="3" fill="none" stroke="#8A8F95" stroke-width="2"/>`},
+"car",
+{top:"#FFFFFF",pants:"#3E5C8A",sleeve:"#FFFFFF",ex:`<path d="M19 30h22v48h-22z" fill="#FFFFFF" stroke="#D0D0D0"/><path d="M30 26v30" stroke="#D0D0D0"/><path d="M25 25q-2 16 5 20q7-4 5-20" stroke="#2B2622" stroke-width="1.5" fill="none"/><circle cx="30" cy="46" r="2" fill="#8A8F95"/>`},
+{top:"#1F2E45",pants:"#1F2E45",sleeve:"#1F2E45",hat:"peak",ex:`<path d="M33 32l3 -1l3 1v4l-3 2l-3-2z" fill="#E2B13C"/>`,prop:`<rect x="21" y="57" width="20" height="14" rx="2" fill="#3B3632"/><path d="M28 61h6v6l-3 2l-3-2z" fill="#E2B13C"/><rect x="29" y="54" width="4" height="4" fill="#3B3632"/>`},
+{top:"#E07B39",pants:"#3E5C8A",prop:`<circle cx="31" cy="62" r="7" fill="#F5F5F5" stroke="#2B2622"/><path d="M31 57l3 3l-1.5 4h-3l-1.5-4z" fill="#2B2622"/>`},
+{top:"#3F5B4A",pants:"#2B2622",sleeve:"#3F5B4A",ex:`<polygon points="25,24 30,34 35,24" fill="#F5F5F5"/>`,prop:`<rect x="20" y="50" width="22" height="18" fill="#B7832F"/><rect x="22" y="52" width="18" height="14" fill="#8FB3C9"/><circle cx="35" cy="56" r="2.5" fill="#F2C75C"/><polygon points="22,66 29,57 36,66" fill="#4F7D3A"/>`},
+{top:"#1F3A5F",pants:"#6B6F75",sleeve:"#1F3A5F",ex:`<polygon points="25,24 30,34 35,24" fill="#E8DCC4"/><rect x="31" y="40" width="5" height="7" fill="#B3261E"/>`,prop:`<rect x="24" y="58" width="16" height="20" rx="3" fill="#A65A3A"/><rect x="30" y="50" width="2" height="9" fill="#2B2622"/><circle cx="27" cy="79" r="2" fill="#2B2622"/><circle cx="37" cy="79" r="2" fill="#2B2622"/>`}
+].map(r=>r===0||r==="car"?r:Object.assign({},R0,{sleeve:r.top||R0.top},r));
+
+const roleOf=i=>i;
+const leg=(id,o,dk)=>`<g id="${id}"${dk?' style="filter:brightness(.78)"':""}><rect x="25" y="56" width="10" height="26" rx="5" fill="${o.pants}"/><g class="sh"><rect x="25.5" y="78" width="9" height="25" rx="4.5" fill="${o.pants}"/><rect x="24" y="100" width="16" height="7" rx="3.5" fill="${o.shoe}"/></g></g>`;
+const arm=(id,o,dk,pr)=>`<g id="${id}"${dk?' style="filter:brightness(.78)"':""}>${pr||""}<rect x="26.5" y="26" width="7" height="18" rx="3.5" fill="${o.sleeve}"/><rect x="27" y="40" width="6" height="16" rx="3" fill="${o.fore||SK}"/><circle cx="30" cy="57" r="3.6" fill="${o.fore===SK||!o.fore?SK:o.fore}"/></g>`;
+function head(o){let h=`<rect x="27" y="18" width="6" height="8" fill="${SK}"/><circle cx="30" cy="13" r="9" fill="${SK}"/><circle cx="27.5" cy="14" r="1.8" fill="#A06C47"/><circle cx="35" cy="12.5" r="1.2" fill="#2B1E16"/>`;
+if(o.beard)h+=`<path d="M20 15Q18 0 32 0Q44 1 43 9L39 6Q33 4 26 8L25 21Q20 20 20 15Z" fill="#3B2A1E"/><path d="M30 17Q33 26 41 18L40 15Q36 18 31 16Z" fill="#3B2A1E"/>`;
+else h+=`<path d="M36 17q2 0 3-1" stroke="#7A4D2B" stroke-width="1.2" fill="none"/><path d="M21 13Q21 3 31 3Q40 4 39 10L36 8Q29 7 24 12Z" fill="${HAIR}"/>`;
+return h+(HAT[o.hat]||"")}
+const CAR=`<g id="car" transform="translate(-22 0)"><path d="M-14 92q6-20 34-20h34q18 0 28 20z" fill="#1F7A7A"/><rect x="-24" y="88" width="110" height="16" rx="7" fill="#1F7A7A"/><path d="M24 76h24q8 0 12 12h-36z" fill="#BFD6E2"/><path d="M0 88q4-10 20-12v12z" fill="#BFD6E2"/><circle cx="34" cy="74" r="7" fill="${SK}"/><path d="M27 72q1-8 8-8q7 0 7 6l-3-2q-5-1-9 2z" fill="${HAIR}"/><circle cx="0" cy="104" r="9" fill="#2B2622"/><circle cx="0" cy="104" r="3.5" fill="#8A949E"/><circle cx="64" cy="104" r="9" fill="#2B2622"/><circle cx="64" cy="104" r="3.5" fill="#8A949E"/><rect x="80" y="92" width="6" height="4" fill="#F2D33C"/></g>`;
+let parts={},oi=-1;
+function dress(k){if(k===oi)return;oi=k;const o=ROLE[k];parts={};
+if(o==="car"){man.innerHTML=`<svg viewBox="0 -4 60 114" style="overflow:visible"><g id="bd">${CAR}</g></svg>`;parts.bd=man.querySelector("#bd");return}
+const torso=`<rect x="19" y="24" width="22" height="38" rx="7" fill="${o.top}"/>`+o.ex;
+man.innerHTML=`<svg viewBox="0 -4 60 114" style="overflow:visible"><g id="bd">${arm("aB",o,1)}${leg("lB",o,1)}${leg("lF",o,0)}${torso}${head(o)}${arm("aF",o,0,o.prop)}</g></svg>`;
+["bd","aB","aF","lB","lF"].forEach(id=>parts[id]=man.querySelector("#"+id));parts.sB=parts.lB.querySelector(".sh");parts.sF=parts.lF.querySelector(".sh")}
+function pose(ph){const s=Math.sin(ph),c=Math.cos(ph);
+if(!parts.lF){parts.bd.setAttribute("transform",`translate(0 ${(Math.sin(ph*3)*0.8).toFixed(1)})`);return}
+const r=(el,a,y)=>el.setAttribute("transform",`rotate(${a.toFixed(1)} 30 ${y})`);
+r(parts.lF,-26*s,58);r(parts.lB,26*s,58);r(parts.sF,40*Math.max(0,c),80);r(parts.sB,40*Math.max(0,-c),80);
+r(parts.aF,(ROLE[oi].prop?10:24)*s,28);r(parts.aB,-24*s,28);parts.bd.setAttribute("transform",`translate(0 ${(-2*Math.abs(c)).toFixed(1)})`)}
+function still(){["lF","lB","sF","sB","aF","aB","bd"].forEach(k=>parts[k]&&parts[k].setAttribute("transform",""))}
+$("jump").innerHTML=ALL.map((s,i)=>`<option value="${i}">${i===0?"The beginning":i<22?"Section "+s[0]+" · Chapters "+rng(s[1],s[2]):"Chapters 98–99 · Country use"}</option>`).join("");
+let cur=0,mx=XS[0],anim=null,playing=false,speed=1,timer=null,ph=0,capT=null;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const CAPS=["In the beginning, people lived on what nature gave.","Needs grow: food, shelter, tools.","Needs became trade, and trade needed common names: the HS code."];
+let K=1,KM=1,DIR=1;
+function place(){const cw=stage.clientWidth;K=Math.min(1,cw/560);KM=Math.max(.8,K);const AX=Math.round(220*K+10);man.style.left=AX+"px";$("crates").style.left=(AX+30)+"px";STG.forEach((g,j)=>{const gp=mx<XS[j]?XS[j]-(XS[j-1]??XS[j]-STEP):(XS[j+1]??XS[j]+STEP)-XS[j];const o=Math.max(0,1-2*Math.abs(mx-XS[j])/gp);g.style.opacity=o.toFixed(3);g.style.visibility=o>0?"visible":"hidden"});world.style.transformOrigin="0 0";world.style.transform=`translate(${AX-mx*K}px,${stage.clientHeight-H*K}px) scale(${K})`;man.style.bottom=((H-G)*K-6)+"px";man.style.transform=`scale(${DIR*KM},${KM})`}
+function crates(i){const s=ALL[i];if(i===0){$("crates").innerHTML="";$("clabel").textContent="";document.querySelectorAll(".sgp.pop").forEach(g=>g.classList.remove("pop"));return}
+let h="";const sc=SCOL[i];for(let n=s[1];n<=s[2];n++)h+=n===77?`<span class="wpl rsv"><b style="background:#9A9A9A">77</b>Reserved</span>`:`<span class="wpl"><b style="background:${sc}">${p2(n)}</b><i class="ti ti-${IC[n]||"flag"}" aria-hidden="true"></i>${CH[n]}</span>`;
+$("crates").innerHTML=h;const nc=s[2]-s[1]+1;auThuds(1);$("crates").classList.toggle("many",nc>6);$("clabel").textContent=i<22?`Section ${s[0]} · ${nc} Chapter${nc>1?"s":""}`:"Chapters 98–99 · Country use"}
+function lad(e,s){const rows=[["Section "+s[0],s[3]],["Chapter "+p2(e[0]),CH[e[0]]],["Heading "+e[1],e[2]],["Subheading "+e[3],e[4]]];return `<div class="lad">${rows.map((r,k)=>`<div style="background:${LV[k]}"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div>`}
+function card(i){const s=ALL[i],c=SCOL[i];
+$("intro").textContent=i===0&&!playing?CAPS[0]:"";
+if(i===0){$("card").innerHTML=`<div class="hd" style="background:${c}"><span class="sec">BEFORE TRADE</span><h3>The beginning</h3></div><div class="bd">${CAPS.map(t=>`<p class="why">${t}</p>`).join("")}<p class="legend"><b>Section</b> = a family of goods (21 in total). <b>Chapter</b> = a 2-digit group inside a Section (96 in total). Press play to begin the walk.</p></div>`}
+else{let t="";for(let n=s[1];n<=s[2];n++)t+=`<div class="tile" style="--tc:${c}"><b>${p2(n)}</b><i class="ti ti-${IC[n]||"flag"}" aria-hidden="true"></i><span>${CH[n]}</span></div>`;
+const nc=s[2]-s[1]+1,sec=i<22;
+$("card").innerHTML=`<div class="hd" style="background:${c}"><span class="sec">${sec?"SECTION "+s[0]:"CHAPTERS 98–99"}</span><h3>${s[3]}</h3><small>${sec?"Chapters "+rng(s[1],s[2])+" · "+nc+" Chapter"+(nc>1?"s":"")+" · ":""}${s[5]}</small></div><div class="bd"><p class="why">${s[7]}</p><div class="ex">${s[8].map(e=>`<span>${e}</span>`).join("")}</div></div>`}
+crates(i);document.querySelectorAll(".sgp").forEach(g=>g.classList.toggle("pop",g.id==="b"+i));
+$("prog").textContent=i===0?"The beginning":i<22?`Section ${i} of 21`:"End of the road";
+$("jump").value=i}
+function go(i,then){i=Math.max(0,Math.min(ALL.length-1,i));const from=mx,to=XS[i],prev=cur;cur=i;
+if(anim)cancelAnimationFrame(anim);clearInterval(capT);$("intro").textContent="";
+if(reduce||from===to||Math.abs(i-prev)>1){mx=to;DIR=1;place();dress(roleOf(i));still();card(i);then&&then();return}
+$("crates").innerHTML="";$("clabel").textContent="";
+DIR=to>from?1:-1;
+const dur=Math.abs(to-from)/STEP*2600/speed,t0=performance.now();
+const f=t=>{const p=Math.min(1,(t-t0)/dur);mx=from+(to-from)*p;ph=Math.abs(mx-from)*0.045;
+dress(roleOf(prev===17?17:(p<.5?prev:i)));pose(ph);place();{const st=Math.floor(ph/Math.PI);if(st!==AU.last){AU.last=st;if(ROLE[oi]!=="car")auStep(i)}}
+if(p<1)anim=requestAnimationFrame(f);else{anim=null;DIR=1;dress(roleOf(i));place();still();card(i);then&&then()}};
+anim=requestAnimationFrame(f)}
+function loop(){if(!playing)return;if(cur>=ALL.length-1){stop();return}timer=setTimeout(()=>{if(playing)go(cur+1,loop)},2800/speed)}
+function setPlay(p){playing=p;$("play").innerHTML=`<i class="ti ti-player-${p?"pause":"play"}" aria-hidden="true"></i>`;$("play").setAttribute("aria-label",p?"Pause":"Play")}
+function intro(done){let k=0;$("intro").textContent=CAPS[0];clearInterval(capT);capT=setInterval(()=>{k++;if(!playing){clearInterval(capT);return}if(k<CAPS.length)$("intro").textContent=CAPS[k];else{clearInterval(capT);$("intro").textContent="";done()}},1900/speed)}
+function start(){if(cur>=ALL.length-1){mx=XS[0];cur=0;place();dress(0);still();card(0)}setPlay(true);clearTimeout(timer);
+if(cur===0&&!reduce)intro(()=>go(1,loop));else timer=setTimeout(()=>go(cur+1,loop),600/speed)}
+function stop(){setPlay(false);clearTimeout(timer);clearInterval(capT)}
+$("play").onclick=()=>playing?stop():start();
+$("next").onclick=()=>{stop();go(cur+1)};
+$("prev").onclick=()=>{stop();go(cur-1)};
+$("speed").onclick=()=>{speed=speed===1?2:1;$("speed").textContent=speed+"×"};
+$("jump").onchange=e=>{stop();go(+e.target.value)};
+const ro=new ResizeObserver(place);ro.observe(stage);
+dress(0);still();place();card(0);
+$("startWalk").onclick=()=>{$("walk").open=true;$("walk").scrollIntoView({behavior:"smooth"});stop();mx=XS[0];cur=0;place();dress(0);still();card(0);setTimeout(start,400)};
+$("browse").onclick=()=>{$("sections").open=true;$("sections").scrollIntoView({behavior:"smooth"});drawPT()};
+const HSD="010121293090,01022129313990,0103109192,01041020,010511121314159499,010611121314192031323339414990,0201102030,0202102030,0203111219212229,0204102122233041424350,020500,0206102122293041498090,020711121314242526274142434445515253545560,0208103040506090,02091090,02101112192091929399,03011119919293949599,0302111314192122232429313233343536394142434445464749515253545556597172737479818283848589919299,03031112131419232425262931323334394142434445464951535455565759636465666768698182838489919299,0304313233394142434445464748495152535455565759616263697172737475798182838485868788899192939495969799,030520313239414243444951525354596162636469717279,03061112141516171931323334353639919293949599,030711121921222931323942434951525960717279818283848788919299,03081112192122293090,03091090,040110204050,04021021299199,04032090,04041090,0405102090,04061020304090,04071119212990,040811199199,040900,04101090,050100,05021090,050400,05051090,05061090,05071090,050800,051000,0511109199,06011020,06021020304090,060311121314151990,06042090,07011090,070200,0703102090,0704102090,070511192129,07061090,070700,0708102090,070920304051525354555659607091929399,07101021222930408090,07112040515990,071220313233343990,0713102031323334353940506090,0714102030405090,080111121921223132,08021112212231324142515261627080919299,08031090,08041020304050,080510212229405090,08061020,0807111920,0808103040,08091021293040,08101020304050607090,0811102090,08121090,08131020304050,081400,09011112212290,090210203040,090300,090411122122,09051020,0906111920,09071020,0908111221223132,0909212231326162,0910111220309199,100111199199,10021090,10031090,10041090,10051090,100610203040,10071090,10081021293040506090,110100,11022090,110311131920,1104121922232930,11051020,1106102030,11071020,1108111213141920,110900,12011090,1202304142,120300,120400,12051090,120600,120710212930405060709199,12081090,120910212223242529309199,12101020,1211203040506090,121221299192939499,121300,12141090,13012090,1302111213141920313239,1401102090,14042090,1501102090,15021090,150300,1504102030,150500,150600,15071090,15081090,150920304090,15101090,15111090,151211192129,151311192129,151411199199,15151119212930506090,1516102030,15171090,151800,152000,15211090,152200,160100,160210203132394142495090,160300,1604111213141516171819203132,1605102129304051525354555657585961626369,17011213149199,17021119203040506090,17031090,17041090,180100,180200,18031020,180400,180500,18061020313290,1901102090,19021119203040,190300,190410203090,1905102031324090,20011090,20021090,20031090,20041090,200510204051596070809199,200600,2007109199,200811192030405060708091939799,20091112192129313941495061697179818990,210111122030,2102102030,210310203090,21041020,210500,21061090,22011090,2202109199,220300,22041021222930,22051090,220600,22071020,220820304050607090,220900,23011020,230210304050,2303102030,230400,230500,23061020304149506090,230700,230800,23091090,2401102030,2402102090,240311199199,2404111219919299,250100,250200,250300,25041090,25051090,25061020,250700,2508103040506070,250900,25101020,25111020,251200,25131020,251400,2515111220,251611122090,25171020304149,25181020,25191090,25201020,252100,2522102030,25231021293090,25241090,2525102030,25261020,252800,252910212230,2530102090,2601111220,260200,260300,260400,260500,260600,260700,260800,260900,261000,261100,26121020,26131090,261400,26151090,26161090,26171090,261800,261900,2620111921293040609199,26211090,270111121920,27021020,270300,270400,270500,270600,270710203040509199,27081020,270900,27101219209199,271111121314192129,2712102090,271311122090,27141090,271500,271600,2801102030,280200,280300,28041021293040506169708090,28051112193040,28061020,280700,280800,28091020,281000,2811111219212229,2812111213141516171990,28131090,28141020,281511122030,28161040,281700,2818102030,28191090,28201090,28211020,282200,282300,28241090,2825102030405060708090,282612193090,28271020313235394149515960,28281090,2829111990,28301090,28311090,2832102030,283311192122242527293040,2834102129,28351022242526293139,28362030405060919299,2837111920,2839111990,284011192030,284130506169708090,28421090,28431021293090,28441020304142434450,28451020304090,28461090,284700,2849102090,285000,28521090,28531090,2901102122232429,2902111920304142434450607090,2903111213141519212223294142434445464748495159616269717273747576777879818283899192939499,290410203132333435369199,29051112131416171922293132394142434445495159,2906111213192129,2907111213151921222329,29081119919299,290911192030414344495060,2910102030405090,291100,291211121921294142495060,291300,291411121319222329313940506162697179,291511121321242931323336394050607090,2916111213141516192031323439,291711121314192032333435363739,291811121314151617181921222329309199,29191090,2920111921222324293090,2921111213141921222930414243444546495159,2922111214151617181921293139414243444950,29231020304090,29241112192123242529,29251112192129,29261020304090,292700,292800,29291090,29301020304060708090,29311020414243444546474849515253545990,293211121314192091929394959699,2933111921293132333435363739414952535455596169717279919299,2934102030919299,2935102030405090,293621222324252627282990,2937111219212223295090,29381090,293911192030414243444549515961626369727980,294000,2941102030405090,294200,30012090,300212131415414249515990,300310203139414243496090,3004102031323941424349506090,30051090,3006103040506070919293,310100,3102102129304050608090,3103111990,3104203090,31051020304051596090,3201102090,32021090,320300,32041112131415161718192090,320500,320611192041424950,320710203040,3208102090,32091090,321000,321100,32121090,32131090,32141090,3215111990,33011213192425293090,33021090,330300,33041020309199,330510203090,3306102090,3307102030414990,340111192030,340231394142495090,340311199199,34042090,34051020304090,340600,340700,35011090,350211192090,350300,350400,35051020,3506109199,35071090,360100,360200,3603102030405060,36041090,360500,36061090,37011020309199,370210313239414243445253545556969798,3703102090,370400,370500,37061090,37071090,380110203090,38021090,380300,380400,38051090,380610203090,380700,380852596162699192939499,380910919293,38101090,38111119212990,381210203139,381300,381400,381511121990,381600,381700,381800,381900,382000,382100,38221112131990,38231112131970,38241030405060818283848586878889919299,3825102030414950616990,382600,382711121314203132394051596162636465686990,39011020304090,390210203090,39031119203090,3904102122304050616990,390512192129309199,39061090,39071021293040506169709199,39081090,3909102031394050,391000,3911102090,3912111220313990,39131090,391400,391510203090,3916102090,391710212223293132333940,39181090,39191090,392010203043495159616263697173799192939499,3921111213141990,3922102090,392310212930405090,39241090,392510203090,39261020304090,40011021222930,40021119203139414951596070809199,400300,400400,400510209199,40061090,400700,400811192129,40091112212231324142,401011121931323334353639,40111020304050708090,4012111213192090,4013102090,40141090,4015121990,401610919293949599,401700,4101205090,4102102129,4103203090,410411194149,41051030,410621223132409192,4107111219919299,411200,411310203090,41141020,41151020,420100,4202111219212229313239919299,42031021293040,420500,420600,43011030608090,430211192030,43031090,430400,4401111221223132394149,4402102090,440311122122232425264142499193949596979899,44041020,440500,440611129192,4407111213141921222325262728299192939495969799,440810313990,440910212229,441011121990,4411121314929394,44121031333439414249515259919299,441300,44141090,44151020,441600,441700,4418111921293040507374757981828389919299,44191112192090,4420111990,442110209199,45011090,450200,45031090,45041090,460121222992939499,460211121990,470100,470200,470311192129,470411192129,470500,4706102030919293,470710203090,480100,48021020405455565758616269,480300,4804111921293139414249515259,48051112192425304050919293,480610203040,480700,4808104090,48092090,481013141922293132399299,481110414951596090,481200,4813102090,48142090,48162090,4817102030,48181020305090,4819102030405060,4820102030405090,48211090,48221090,4823204061697090,4901109199,49021090,490300,490400,49052090,490600,490700,49081090,490900,491000,4911109199,500100,500200,500300,500400,500500,500600,5007102090,51011119212930,5102111920,5103102030,510400,5105102129313940,51061020,51071020,51081020,51091090,511000,51111119203090,51121119203090,511300,520100,5202109199,520300,5204111920,5205111213141521222324262728313233343541424344464748,52061112131415212223242531323334354142434445,52071090,520811121319212223293132333941424349515259,520911121921222931323941424349515259,52101119212931323941495159,52111112192031323941424349515259,521211121314152122232425,530110212930,53021090,53031090,530500,53061020,53071020,5308102090,530911192129,53101090,531100,54011020,540211192031323334394445464748495152535961626369,54031031323339414249,540411121990,540500,540600,540710203041424344515253546169717273748182838491929394,5408102122232431323334,5501111920304090,55021090,5503111920304090,55041090,55051020,55061020304090,550700,55081020,5509111221223132414251525359616269919299,55101112203090,5511102030,5512111921299199,55131112131921232931394149,5514111219212223293041424349,5515111213192122299199,55161112131421222324313233344142434491929394,560121222930,560210212990,56031112131491929394,56041090,560500,560600,5607212941495090,5608111990,560900,57011090,5702102031323941424950919299,5703102129313990,5704102090,570500,5801102122232627313233363790,5802102030,580300,580410212930,580500,5806102031323940,58071090,58081090,580900,581010919299,581100,59011090,5902102090,5903102090,59041090,590500,5906109199,590700,590800,590900,591000,5911102031324090,600110212229919299,60024090,60031020304090,60041090,60052122232435363738394142434490,60061021222324313233344142434490,6101203090,610210203090,6103102223293132333941424349,610413192223293132333941424344495152535961626369,6105102090,6106102090,61071112192122299199,61081119212229313239919299,61091090,6110111219203090,6111203090,61121112192031394149,611300,6114203090,6115102122293094959699,61161091929399,6117108090,620120304090,620220304090,62031112192223293132333941424349,620411121319212223293132333941424344495152535961626369,6205203090,62061020304090,620711192122299199,62081119212229919299,6209203090,62101020304050,6211111220323339424349,621210203090,62132090,62141020304090,6215102090,621600,62171090,63011020304090,6302102122293132394051535960919399,63031219919299,630411192091929399,6305102032333990,630612192229304090,6307102090,630800,630900,63101090,6401109299,64021219209199,64031219204051599199,6404111920,6405102090,6406102090,650100,650200,650400,650500,6506109199,650700,6601109199,660200,66032090,670100,67021090,670300,670411192090,680100,68021021232991929399,680300,68041021222330,6805102030,6806102090,68071090,680800,6809111990,681011199199,681140818289,6812809199,6813208189,68141090,681511121319209199,690100,6902102090,6903102090,69041090,69051090,690600,69072122233040,690911121990,69101090,69111090,691200,69131090,69141090,700100,70021020313239,700312192030,70042090,700510212930,700600,700711192129,700800,7009109192,7010102090,7011102090,701310222833374142499199,701400,70151090,70161090,7017102090,7018102090,7019111213141519616263646566697172738090,702000,7101102122,71021021293139,7103109199,71041021299199,71051090,7106109192,710700,710811121320,710900,71101119212931394149,711100,711230919299,7113111920,7114111920,71151090,71161020,7117111990,71181090,7201102050,7202111921293041495060708091929399,72031090,720410212930414950,7205102129,72061090,720711121920,72081025262736373839405152535490,7209151617182526272890,72101112203041495061697090,7211131419232990,7212102030405060,721310209199,72141020309199,7215105090,7216102122313233405061699199,721710203090,7218109199,72191112131421222324313233343590,722011122090,722100,72221119203040,722300,72241090,72251119304050919299,7226111920919299,7227102090,72281020304050607080,72292090,73011020,730210304090,730300,730411192223242931394149515990,730511121920313990,730611192129304050616990,730711192122232991929399,73081020304090,730900,7310102129,731100,73121090,731300,731412141920313941424950,73151112192081828990,731600,731700,7318111213141516192122232429,73194090,7320102090,732111121981828990,7322111990,7323109192939499,732410212990,7325109199,732611192090,740100,740200,740311121319212229,740400,740500,74061020,7407102129,74081119212229,74091119212931394090,741011122122,741110212229,74121020,741300,74151021293339,74181020,74192080,75011020,75021020,750300,750400,750511122122,75061020,7507111220,75081090,76011020,760200,76031020,7604102129,760511192129,760611129192,7607111920,76081020,760900,76101090,761100,76121090,761300,76141090,76151020,7616109199,7801109199,780200,7804111920,780600,7901111220,790200,79031090,790400,790500,790700,80011020,800200,800300,800700,81011094969799,8102109495969799,810320309199,81041119203090,8105203090,81061090,8108203090,8109212931399199,8110102090,811100,81121213192122293139414951525961699299,811300,8201103040506090,820210203139409199,820310203040,8204111220,8205102030405159607090,820600,820713192030405060708090,82081020304090,820900,821000,8211109192939495,8212102090,821300,8214102090,821510209199,830110203040506070,83021020304142495060,830300,830400,8305102090,830610212930,83071090,8308102090,83091090,831000,831110203090,840110203040,84021112192090,84031090,8404102090,84051090,840610818290,84071021293132333490,8408102090,8409109199,841011121390,84111112212281829199,841210212931398090,8413111920304050607081829192,841410203040515960708090,8415102081828390,841610203090,841710208090,841810212930405061699199,84191112192033343539405060818990,8420109199,8421111219212223293132399199,8422111920304090,842310203081828990,84241020304149828990,842511193139414249,8426111219203041499199,8427102090,842810203132333940607090,84291119203040515259,8430102031394149506169,84311020313941424349,8432102129313941428090,84331119203040515253596090,8434102090,84351090,8436102129809199,8437108090,84381020304050608090,84391020309199,84401090,8441102030408090,8442304050,844311121314151617193132399199,844400,84451112131920304090,844610212930,844711122090,84481119203132333942495159,844900,84501112192090,84511021293040508090,84521021293090,845310208090,845410203090,84551021223090,845611122030405090,8457102030,845811199199,8459102129313941495159616970,846012192223242931394090,84612030405090,84621119222324252629323339424951596162636990,846310203090,8464102090,8465102091929394959699,846610203091929394,846711192122298189919299,846810208090,8470102129305090,84713041495060708090,8472103090,84732129304050,847410203132398090,847510212990,84762129818990,84771020304051598090,84781090,847910203040506071798182838990,8480102030414950607179,8481102030408090,84821020304050809199,848310203040506090,8484102090,84851020308090,84861020304090,84871090,85011020313233344051525361626364717280,850211121320313940,850300,85041021222331323334405090,850511192090,850610304050608090,850710203050608090,850811196070,8509408090,851010203090,851110203040508090,85121020304090,85131090,85141119203132394090,85151119212931398090,85161021293132334050607172798090,8517111314186162697179,85181021222930405090,851920308189,85211090,85221090,85232129414951525980,8524111219919299,8525506081828389,8526109192,85271213192129919299,8528424952596269717273,85291090,8530108090,853110208090,8532102122232425293090,853310212931394090,853400,8535102129304090,853610203041495061697090,85371020,85381090,8539102122293132394149515290,85401112204060717981899199,8541102129304142434951596090,85423132333990,8543102030407090,85441119203042496070,854511192090,8546102090,8547102090,854800,85491112131419212931399199,86011020,86021090,86031090,860400,860500,86061030919299,86071112192129309199,860800,860900,8701102122232429309192939495,87021020304090,87031021222324313233405060708090,870410212223313241424351526090,87051020304090,870600,87071090,8708102122293040507080919293949599,8709111990,871000,871110203040506090,871200,87131090,8714102091929394959699,871500,871610203139408090,880100,8802111220304060,880400,8805102129,88061021222324299192939499,880710203090,890110203090,890200,89031112192122233132339399,890400,8905102090,89061090,89071090,890800,9001102030405090,900211192090,9003111990,90041090,9005108090,90063040535961699199,900710209192,90085090,901010506090,901110208090,90121090,901310208090,901410208090,9015102030408090,901600,90171020308090,901811121314192031323941495090,90191020,902000,90211021293139405090,90221213141921293090,902300,9024108090,902511198090,902610208090,902710203050818990,902810203090,9029102090,90301020313233394082848990,9031102041498090,90321020818990,903300,9101111921299199,910211121921299199,91031090,910400,9105111921299199,91061090,910700,91081112192090,91091090,911011121990,911110208090,91122090,9113102090,9114304090,9201102090,92021090,92051090,920600,92071090,92081090,92093091929499,9301102090,930200,930310203090,930400,930510209199,930621293090,930700,940110203139414952535961697179809199,94021090,9403102030405060708283899199,9404102129304090,9405111921293139414249506169919299,9406102090,950300,95042030405090,95051090,95061112192129313239405159616269709199,950710203090,950810212223242526293040,96011090,960200,960310212930405090,960400,960500,96061021222930,9607111920,96081020304050609199,9609102090,961000,961100,96121020,961310208090,961400,9615111990,96161020,961700,961800,961900,962000,9701212229919299,97021090,97031090,970400,9705102122293139,97061090";
+const HSH={},HC={};HSD.split(",").forEach(g=>{const h=g.slice(0,4),sub=g.slice(4).match(/../g)||[];HSH[h]=sub;HC[+h.slice(0,2)]=(HC[+h.slice(0,2)]||0)+1});
+function cfFind(){const m=$("cfm"),v=$("cfq").value.replace(/\D/g,"");m.className="cfm";
+if(v.length!==4&&v.length!==6){m.textContent="Type 4 digits (heading) or 6 digits (subheading), e.g. 8517 or 0901.21.";return}
+const h=v.slice(0,4),n=+v.slice(0,2),si=S.findIndex(s=>n>=s[1]&&n<=s[2]);
+if(!HSH[h]||si<0){m.className="cfm bad";m.textContent=`${h} is not a heading in HS 2022. Check the digits.`;return}
+const sub=v.length===6?v.slice(4):"";if(sub&&!HSH[h].includes(sub)){m.className="cfm bad";m.textContent=`Heading ${h} exists, but ${h}.${sub} is not a subheading in HS 2022.`;return}
+const e=CHX[n],ex=e&&e[0]===h;sS=si;sC=n;sH=ex&&(!sub||e[2]===h+"."+sub)?1:0;renderPT();const pt=$("pt"),cb=pti.querySelector(`[data-ch="${n}"]`);if(cb){const r=cb.getBoundingClientRect(),q=pt.getBoundingClientRect();pt.scrollLeft+=Math.max(0,r.right-q.right+40)}
+const nm=ex?(sub?(e[2]===h+"."+sub?" · "+e[3]:""):" · "+e[1]):"";
+m.innerHTML=`<b>Found in HS 2022</b><div class="cfp"><span style="background:${LV[0]}">Section ${S[si][0]}</span><i class="ti ti-arrow-right" aria-hidden="true"></i><span style="background:${LV[1]}">Chapter ${p2(n)} · ${CH[n]}</span><i class="ti ti-arrow-right" aria-hidden="true"></i><span style="background:${LV[2]}">Heading ${h}${!sub&&nm?nm:""}</span>${sub?`<i class="ti ti-arrow-right" aria-hidden="true"></i><span style="background:${LV[3]}">Subheading ${h}.${sub}${nm}</span>`:""}</div>${nm?"":`Official wording: <a href="https://www.wcotradetools.org/en/harmonized-system">see the WCO <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>`}`}
+$("cfgo").onclick=cfFind;$("cfq").addEventListener("keydown",ev=>{if(ev.key==="Enter")cfFind()});
+let sS=-1,sC=-1,sH=0;
+const pti=$("pti"),ptl=$("ptl");
+function bx(lv,on,inner,attr){return `<button class="bx${on?" on":""}" ${attr} style="${on?`background:${LV[lv]};border-color:${LV[lv]}`:""}">${inner}</button>`}
+function renderPT(){let h=`<div class="col" data-c="0" style="width:120px"><h4>Root</h4><div class="bx rootbx" id="ptroot">Goods traded by mankind</div></div>`;
+h+=`<div class="col" data-c="1"><h4>Section</h4>${S.map((s,i)=>bx(0,i===sS,`<span class="sw" style="background:${SCOL[i+1]}"></span><span><b>${s[0]}</b> ${s[3]}</span>`,`data-s="${i}" aria-pressed="${i===sS}"`)).join("")}</div>`;
+if(sS>=0){const s=S[sS];let cs="";for(let n=s[1];n<=s[2];n++)cs+=n===77?`<div class="bx note"><b>77</b> Reserved, empty</div>`:bx(1,n===sC,`<b>${p2(n)}</b><span>${CH[n]}<small class="hc">${HC[n]||0} headings</small></span>`,`data-ch="${n}" aria-pressed="${n===sC}"`);
+h+=`<div class="col" data-c="2" id="c2"><h4>Chapters of Section ${s[0]}</h4>${cs}<button class="ptgo" data-go="${sS+1}"><i class="ti ti-walk" aria-hidden="true"></i> See it on the walk</button></div>`;
+if(sC>=0&&CHX[sC]){const e=CHX[sC];
+h+=`<div class="col" data-c="3" id="c3"><h4>Heading · 4 digits</h4>${bx(2,sH,`<b>${e[0]}</b><span>${e[1]}</span>`,`data-h="1" aria-pressed="${!!sH}"`)}</div>`+(sH?`<div class="col" data-c="4" id="c4"><h4>Subheading · 6 digits</h4>${bx(3,1,`<b>${e[2]}</b><span>${e[3]}</span>`,"")}<div class="bx note" style="cursor:default;color:var(--ink);border-style:solid;display:block;line-height:1.5"><b style="display:block;min-width:0;white-space:normal">Chapter ${p2(sC)} · ${CH[sC]}</b>One typical example shown. This Chapter has more headings.<br><a href="https://www.wcotradetools.org/en/harmonized-system">See the full official list (WCO) <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a></div></div>`:"")}}
+pti.innerHTML=`<svg class="ptl" id="ptl" aria-hidden="true"></svg>`+h;
+const top=(sel)=>{const el=pti.querySelector(sel);return el?el.getBoundingClientRect().top-pti.getBoundingClientRect().top:0};
+const c2=$("c2");if(c2)c2.style.marginTop=Math.max(0,top(`[data-s="${sS}"]`)-24)+"px";
+const c3=$("c3");if(c3)c3.style.marginTop=Math.max(0,top(`[data-ch="${sC}"]`)-24)+"px";
+const c4=$("c4");if(c4)c4.style.marginTop=Math.max(0,top(`[data-h="1"]`)-24)+"px";
+drawPT()}
+function drawPT(){const svg=pti.querySelector(".ptl");if(!svg||!pti.offsetWidth)return;const o=pti.getBoundingClientRect();svg.setAttribute("width",pti.scrollWidth);svg.setAttribute("height",pti.scrollHeight);
+const pt=(el,side)=>{const r=el.getBoundingClientRect();return [side?r.right-o.left:r.left-o.left,r.top-o.top+r.height/2]};
+const link=(a,b,hot)=>{if(!a||!b)return "";const[x1,y1]=pt(a,1),[x2,y2]=pt(b,0),m=(x1+x2)/2;return `<path d="M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}" fill="none" stroke="${hot?"#1F3A5F":"#C9BFAE"}" stroke-width="${hot?2.5:1.2}"/>`};
+const root=pti.querySelector("#ptroot");let d="";
+pti.querySelectorAll("[data-s]").forEach(b=>d+=link(root,b,+b.dataset.s===sS));
+const ss=pti.querySelector(`[data-s="${sS}"]`);if(ss)pti.querySelectorAll("#c2 .bx").forEach(b=>d+=link(ss,b,+b.dataset.ch===sC));
+const cc=pti.querySelector(`[data-ch="${sC}"]`),c3b=pti.querySelector("#c3 .bx");if(cc&&c3b)d+=link(cc,c3b,1);
+const hh=pti.querySelector(`[data-h="1"]`),c4b=pti.querySelector("#c4 .bx");if(hh&&c4b)d+=link(hh,c4b,1);
+svg.innerHTML=d}
+function slide(){const p=$("pt");requestAnimationFrame(()=>p.scrollLeft=p.scrollWidth)}
+pti.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+if(b.dataset.go){stop();$("walk").open=true;$("walk").scrollIntoView({behavior:"smooth"});go(+b.dataset.go);return}
+if(b.dataset.s){const v=+b.dataset.s;sS=v===sS?-1:v;sC=-1;sH=0}
+else if(b.dataset.ch){sC=+b.dataset.ch;sH=0}
+else if(b.dataset.h){sH=sH?0:1}else return;
+renderPT();slide()});
+$("sections").addEventListener("toggle",()=>{if($("sections").open)drawPT()});
+const ro2=new ResizeObserver(drawPT);ro2.observe(pti);
+renderPT();
+const CP=['<span class="c2">09</span>','<span class="c2">09</span><span class="c4">01</span>','<span class="c2">09</span><span class="c4">01</span>.<span class="c6">21</span>','<span class="c2">09</span><span class="c4">01</span>.<span class="c6">21</span><span style="color:var(--mute)">··</span>'];
+let bs=-1;const lv=[...$("lvl").children];
+$("buildBtn").onclick=()=>{bs=(bs+1)%5;if(bs===4){bs=-1;$("code").innerHTML='<span style="color:var(--line)">_ _ _ _ . _ _</span>';lv.forEach(d=>d.classList.remove("on"));$("buildBtn").lastChild.textContent=" Build the code";return}
+$("code").innerHTML=CP[bs];lv.forEach((d,k)=>d.classList.toggle("on",k<=bs));$("buildBtn").lastChild.textContent=bs===3?" Start again":" Next digits"};
+const TL=[["1950","Brussels convention on tariff nomenclature (BTN), signed 15 December 1950: the forerunner whose order the HS inherited"],["1983","HS Convention adopted (June)"],["1988","The HS enters into force on 1 January"],["1992 to 2017","Regular updates, roughly every five years"],["2022","Current edition: 1,228 headings and 5,612 subheadings",1],["2028","Next edition from 1 January 2028: 1,229 headings and 5,852 subheadings"]];
+
+
+const LF=(a)=>({L:a});
+const BAG=["VIII","Hides, leather and travel goods","42","Leather goods, bags and travel goods","4202","Trunks, cases and bags, including handbags"];
+const COF=["II","Plants and crops","09","Coffee, tea and spices","0901","Coffee"];
+const PL=["XVI","Machinery and electrical equipment","84","Machinery and mechanical appliances"];
+const CLF={
+bag:{n:"Handbag",i:"briefcase",t:{q:"What is it used for?",o:[["Carrying personal items",{q:"What is the outer surface made of?",o:[["Leather",LF(BAG.concat(["4202.21","Outer surface of leather","Rule 1 picks heading 4202 from its wording. Rule 6 then picks the subheading by the outer surface."]))],["Plastic sheeting or textile",LF(BAG.concat(["4202.22","Outer surface of plastic sheeting or textile","Same heading as a leather handbag. Only the outer surface changes the subheading (Rule 6)."]))]]}],["Wearing on the body","A handbag is carried, not worn, so it is not clothing. Try again."]]}},
+cof:{n:"Coffee",i:"coffee",t:{q:"Is the coffee roasted?",o:[["Not roasted",{q:"Is it decaffeinated?",o:[["No",LF(COF.concat(["0901.11","Not roasted, not decaffeinated","Raw green beans. The subheadings split by roasting, then by caffeine."]))],["Yes",LF(COF.concat(["0901.12","Not roasted, decaffeinated","Raw beans with the caffeine removed."]))]]}],["Roasted",{q:"Is it decaffeinated?",o:[["No",LF(COF.concat(["0901.21","Roasted, not decaffeinated","Roasting is processing, so it moves to a different subheading."]))],["Yes",LF(COF.concat(["0901.22","Roasted, decaffeinated","Both processes: roasted and decaffeinated."]))]]}]]}},
+pump:{n:"Pump",i:"settings",t:{q:"What does it pump?",o:[["Liquids",{q:"What type of pump?",o:[["Centrifugal",LF(PL.concat(["8413","Pumps for liquids","8413.70","Other centrifugal pumps","Heading 8413 is chosen by function: pumping liquids."]))],["Reciprocating (piston)",LF(PL.concat(["8413","Pumps for liquids","8413.50","Other reciprocating positive displacement pumps","The pumping principle decides the subheading."]))],["Rotary (gear or screw)",LF(PL.concat(["8413","Pumps for liquids","8413.60","Other rotary positive displacement pumps","The pumping principle decides the subheading."]))]]}],["Air or gas (vacuum)",LF(PL.concat(["8414","Air or vacuum pumps, compressors and fans","8414.10","Vacuum pumps","Same Chapter, different heading: what it moves (air instead of liquid) changes the heading."]))]]}},
+shirt:{n:"Men's shirt",i:"shirt",t:{q:"Is the fabric knitted or woven?",o:[["Knitted",{q:"What fibre is it made of?",o:[["Cotton",LF(["XI","Textiles and clothing","61","Knitted clothing","6105","Men's or boys' shirts, knitted","6105.10","Of cotton","Knitted or woven decides the Chapter (61 or 62). The fibre decides the subheading."])],["Man-made fibres",LF(["XI","Textiles and clothing","61","Knitted clothing","6105","Men's or boys' shirts, knitted","6105.20","Of man-made fibres","Same heading as cotton. The fibre changes only the subheading."])]]}],["Woven",{q:"What fibre is it made of?",o:[["Cotton",LF(["XI","Textiles and clothing","62","Woven clothing","6205","Men's or boys' shirts","6205.20","Of cotton","Woven shirts sit in Chapter 62, not 61. One fabric question moves the whole Chapter."])],["Man-made fibres",LF(["XI","Textiles and clothing","62","Woven clothing","6205","Men's or boys' shirts","6205.30","Of man-made fibres","Woven, man-made fibres."])]]}]]}}
+};
+let cP=null,cN=null;
+$("clfP").innerHTML=Object.entries(CLF).map(([k,v])=>`<button data-p="${k}"><i class="ti ti-${v.i}" aria-hidden="true"></i> ${v.n}</button>`).join("");
+function clfPath(L){const lv=[["Section "+L[0],L[1]],["Chapter "+L[2],L[3]],["Heading "+L[4],L[5]],["Subheading "+L[6],L[7]]];
+$("clfPath").innerHTML=lv.map((r,k)=>`<div style="background:${LV[k]}"><small>${r[0].split(" ")[0]}</small><b>${r[0].split(" ").slice(1).join(" ")}</b>${r[1]}</div>`).join("");
+[...$("clfPath").children].forEach((d,k)=>setTimeout(()=>d.classList.add("on"),reduce?0:250+k*450));
+$("clfNote").textContent=L[8]+" Next: add the importing country's national digits."}
+function clfAsk(node){if(node.L){clfPath(node.L);return}
+const id="q"+Math.random().toString(36).slice(2,7);
+$("clfQ").insertAdjacentHTML("beforeend",`<div data-n="${id}"><div class="q">${node.q}</div><div class="row">${node.o.map((o,k)=>`<button data-o="${k}" data-n="${id}">${o[0]}</button>`).join("")}</div><div class="hintx"></div></div>`);
+$("clfQ").lastElementChild._node=node}
+$("clfP").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cP=b.dataset.p;$("clfP").querySelectorAll("button").forEach(x=>x.classList.toggle("sel",x===b));$("clfQ").innerHTML="";$("clfPath").innerHTML="";$("clfNote").textContent="";clfAsk(CLF[cP].t)});
+$("clfQ").addEventListener("click",e=>{const b=e.target.closest("button[data-o]");if(!b)return;const blk=b.closest("div[data-n]"),node=blk._node,ch=node.o[+b.dataset.o][1];
+while(blk.nextElementSibling)blk.nextElementSibling.remove();$("clfPath").innerHTML="";$("clfNote").textContent="";
+blk.querySelectorAll("button").forEach(x=>x.classList.toggle("sel",x===b));
+if(typeof ch==="string"){blk.querySelector(".hintx").textContent=ch;return}blk.querySelector(".hintx").textContent="";clfAsk(ch)});
+let gBr=false;const REF={u:[15,40],b:[60,120]};
+function gUpd(){const p=+$("gP").value,[lo,hi]=gBr?REF.b:REF.u;$("gPv").textContent="USD "+p;
+$("gRef").textContent=`Illustrative usual import price for ${gBr?"this brand":"similar unbranded shoes"}: USD ${lo}–${hi} per pair.`;
+const z=(v)=>Math.round((v-5)/195*100);$("gZ").style.background=`linear-gradient(90deg,#B3261E 0 ${z(lo*.6)}%,#B7832F ${z(lo*.6)}% ${z(lo)}%,#4F7D3A ${z(lo)}% 100%)`}
+function gVal(){const p=+$("gP").value,lo=(gBr?REF.b:REF.u)[0];return p<lo*.6?["r","Customs will likely query the value",gBr?"Far below the usual price for this brand. Expect requests for the contract, payment proof and price lists, and possibly a counterfeit check by the brand owner.":"Far below similar goods. Expect requests for proof of the price paid."]:p<lo?["a","May be queried","Below the usual range. Keep the invoice, contract and payment proof ready."]:["g","Consistent with similar goods","Within the usual range, so normally accepted, subject to routine checks."]}
+["gU","gB"].forEach(id=>$(id).onclick=()=>{gBr=id==="gB";$("gU").classList.toggle("sel",!gBr);$("gB").classList.toggle("sel",gBr);$("gP").value=gBr?100:30;gUpd();gReset()});
+$("gP").addEventListener("input",()=>{gUpd();gReset()});
+function gReset(){["g1","g2","g3"].forEach(id=>$(id).className="gate");$("gRes").innerHTML="";const bx=$("gBox");bx.style.transition="none";bx.style.left="2%";void bx.offsetWidth;bx.style.transition=""}
+$("gGo").onclick=()=>{gReset();const v=gVal();const R=[["g1","g","Code","6403.99 · leather shoes. Classification checked."],["g2","g","Origin","Origin declaration matches the supplier's country. Checked."],["g3",v[0],"Value: "+v[1],v[2]]];
+requestAnimationFrame(()=>{$("gBox").style.left="88%"});
+R.forEach((r,k)=>setTimeout(()=>{$(r[0]).classList.add(r[1]);$("gRes").insertAdjacentHTML("beforeend",`<div><b>${r[2]}</b>${r[3]}</div>`)},reduce?0:(k+1)*900))};
+gUpd();
+
+$("moreBtn").onclick=()=>{const o=$("story3").classList.toggle("open");$("moreBtn").textContent=o?"Show less":"Read more";$("moreBtn").setAttribute("aria-expanded",o)};
+const AU={on:false,C:null,M:null,nb:null,timer:null,last:-1};
+function auInit(){if(AU.C)return;const C=new (window.AudioContext||window.webkitAudioContext)();AU.C=C;const b=C.createBuffer(1,C.sampleRate,C.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;AU.nb=b;AU.M=C.createGain();AU.M.gain.value=.7;AU.M.connect(C.destination)}
+function auN(t,dur,f,q,g){const C=AU.C,s=C.createBufferSource();s.buffer=AU.nb;const fl=C.createBiquadFilter();fl.type="bandpass";fl.frequency.value=f;fl.Q.value=q;const e=C.createGain();e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g,t+.01);e.gain.exponentialRampToValueAtTime(.001,t+dur);s.connect(fl).connect(e).connect(AU.M);s.start(t);s.stop(t+dur+.05)}
+function auT(t,f,dur,type,g,f2){const C=AU.C,o=C.createOscillator(),e=C.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g,t+.02);e.gain.exponentialRampToValueAtTime(.001,t+dur);o.connect(e).connect(AU.M);o.start(t);o.stop(t+dur+.05)}
+const SURF={hunt:0,dawn:0,dig:1,chem:2,craft:2,metal:3,cult:3,nat:3};
+function auStep(i){if(!AU.on)return;const s=SURF[ALL[i][4]]||0;auN(AU.C.currentTime,.12,[400,1200,250,2500][s],[1.2,.8,2,4][s],.3)}
+function auThuds(n){if(!AU.on)return;const t=AU.C.currentTime;for(let k=0;k<n;k++){const x=t+.4+k*.09;auT(x,110,.3,"sine",.35,40)}}
+function auBar(){if(!AU.on)return;const C=AU.C,t0=C.currentTime+.05,beat=.6,P=[392,440,523,587,659,784],lv=cur<=1?0:cur<=4?1:cur<=14?2:3,g=.45,bar=Math.floor(t0/2.4);
+for(let k=0;k<4;k++)auT(t0+k*beat,90,.3,"sine",.35,45);
+if(lv>=1)[0,2,4,3].forEach((n,k)=>auT(t0+k*beat,P[(n+bar)%6],beat*.9,"triangle",.12*g));
+if(lv>=2)auT(t0,[196,262,220,294][bar%4],4*beat,"sawtooth",.04*g);
+if(lv>=3)for(let k=0;k<8;k++)auT(t0+k*beat/2,P[(k+bar)%6]*2,beat/2*.8,"square",.035*g)}
+$("snd").onclick=()=>{try{auInit();AU.C.resume();AU.on=!AU.on;clearInterval(AU.timer);if(AU.on){auBar();AU.timer=setInterval(auBar,2400)}$("snd").innerHTML=`<i class="ti ti-volume${AU.on?"":"-off"}" aria-hidden="true"></i>`;$("snd").setAttribute("aria-label",AU.on?"Turn sound off":"Turn sound on");$("snd").setAttribute("aria-pressed",AU.on)}catch(e){$("snd").disabled=true}};
+
+$("dGo").onclick=()=>{const bx=$("dBox");["dS1","dS2"].forEach(i=>$(i).classList.remove("on"));["d1","d2"].forEach(i=>$(i).className="gate");bx.style.transition="none";bx.style.left="2%";void bx.offsetWidth;bx.style.transition="left 1.4s linear";$("dMsg").textContent="";
+requestAnimationFrame(()=>bx.style.left="23%");setTimeout(()=>{$("d1").classList.add("g");$("dS1").classList.add("on");$("dMsg").textContent="Export desk: 8413.70 plus the exporting country's digits .10";bx.style.left="73%"},reduce?0:1500);
+setTimeout(()=>{$("d2").classList.add("a");$("dS2").classList.add("on");$("dMsg").textContent="Import desk re-stamps it: same 8413.70, different national digits .90.00. The importing country's tariff decides."},reduce?0:3000)};
+$("vGo").onclick=()=>{$("beam").style.transform="rotate(10deg)";$("vMsg").innerHTML="<b>Verdict (US Court of International Trade, 2017):</b> a blanket, heading 6301 at 8.5% duty, sleeves or not."};
+$("sGo").onclick=()=>{const c=[...$("shift").children];c.forEach(d=>d.classList.remove("on","ch"));$("sMsg").textContent="";const M=["Raw cotton, Chapter 52, heading 5201.","Spun into yarn: heading changes 5201 → 5205. A change-of-heading rule would be met here.","Woven into fabric: heading changes again, 5205 → 5208, still Chapter 52.","Sewn into a shirt: the Chapter changes 52 → 62. A change-of-Chapter rule is met: origin can be gained where the shirt is made."];
+c.forEach((d,k)=>setTimeout(()=>{d.classList.add("on");if(k===3)d.classList.add("ch");$("sMsg").textContent=M[k]},reduce?0:k*1100))};
+const va=()=>{const v=+$("vaR").value,ok=v>=40;$("vaV").textContent=v+"%";$("vaBar").style.width=v+"%";$("vaBar").style.background=ok?"#4F7D3A":"#B7832F";$("vaMsg").textContent=ok?"Threshold met in this example: the goods can qualify as originating.":"Below the example threshold: the goods would not qualify on value added alone."};
+$("vaR").addEventListener("input",va);va();
+
+const NAT=[[".00","Country A: 8 digits"],[".10.00","Country B: 10 digits"],[".00.00.00","Country C: 12 digits"]];let nk=0;
+const natSet=()=>{$("natD").textContent=NAT[nk][0];$("natL").textContent=NAT[nk][1]+" (illustrative)";nk=(nk+1)%NAT.length};natSet();if(!reduce)setInterval(natSet,2200);
+
+const TLP=[["1950",0,"Brussels convention on tariff nomenclature signed, 15 December 1950"],["1983",17,"HS Convention adopted (June)"],["1988",24,"HS enters into force on 1 January"],["1992",33,"First update"],["1996",41,"Update"],["2002",53,"Update"],["2007",64,"Update"],["2012",75,"Update"],["2017",86,"Update"],["2022",93,"Current edition: 1,228 headings, 5,612 subheadings"],["2028",100,"Next edition from 1 January 2028: 1,229 headings and 5,852 subheadings"]];
+$("tlbar").insertAdjacentHTML("beforeend",TLP.map((t,i)=>`<button data-t="${i}" class="${t[0]==="2022"?"now":""}" style="left:${i*10}%" aria-label="${t[0]}"></button>`+([0,2,4,6,9].includes(i)?`<small style="left:${i*10}%">${t[0]}</small>`:"")).join(""));
+const tlSel=i=>{$("tlbar").querySelectorAll("button").forEach((b,k)=>b.classList.toggle("on",k===i));$("tlT").textContent=TLP[i][0]+" · "+TLP[i][2]};
+$("tlbar").addEventListener("click",e=>{const b=e.target.closest("button[data-t]");if(b)tlSel(+b.dataset.t)});tlSel(9);
+const FL=[["license","Permit or licence"],["ban","Prohibited or restricted"],["flame","Dangerous goods"],["shield","Export controls"],["heart-rate-monitor","Health and safety"],["scale","Extra duties"]];
+const SCP=[["Lithium-ion batteries","8507.60",[2,4],"Dangerous goods rules for transport, plus safety certification in many markets."],["Medicines in tablets","3004.90",[0,4],"Usually needs registration or approval from the health authority."],["Fresh beef","0201.30",[0,4],"Health or veterinary certificates are usually required."],["Drones","8806",[0,2,3],"Aviation approval, battery rules, and export controls for some models."],["Solvent-based paint","3208.10",[2],"Often flammable, so dangerous goods rules apply."],["Seamless steel pipes","7304.19",[5],"Some markets apply anti-dumping or safeguard duties."],["Cotton shirts","6205.20",[],"Usually routine: duty and VAT, with no special controls."]];
+$("scF").innerHTML=FL.map(f=>`<div><i class="ti ti-${f[0]}" aria-hidden="true"></i>${f[1]}</div>`).join("");
+$("scP").innerHTML=SCP.map((p,i)=>`<button data-sc="${i}">${p[0]}</button>`).join("");
+$("scP").addEventListener("click",e=>{const b=e.target.closest("button[data-sc]");if(!b)return;const p=SCP[+b.dataset.sc],F=[...$("scF").children];$("scP").querySelectorAll("button").forEach(x=>x.classList.toggle("sel",x===b));F.forEach(d=>d.classList.remove("on"));$("scN").textContent="";const c=$("scC");c.textContent=p[1];c.classList.remove("go");void c.offsetWidth;c.classList.add("go");
+setTimeout(()=>{p[2].forEach((k,j)=>setTimeout(()=>F[k].classList.add("on"),reduce?0:j*250));$("scN").textContent=p[2].length?p[3]:"No flags: "+p[3]},reduce?0:900)});
+const accs=[...document.querySelectorAll("details.acc")];
+$("openAll").onclick=()=>{accs.forEach(d=>d.open=true);drawPT()};
+$("closeAll").onclick=()=>accs.forEach(d=>d.open=false);
+const calc=()=>{const n=id=>Math.max(0,parseFloat($(id).value)||0),v=n("cv"),d=v*n("dr")/100,t=(v+d)*n("vr")/100,f=x=>x.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});$("o1").textContent=f(d);$("o2").textContent=f(t);$("o3").textContent=f(d+t);const T=v+d+t||1;$("sk1").style.width=(v/T*100)+"%";$("sk2").style.width=(d/T*100)+"%";$("sk3").style.width=(t/T*100)+"%"};
+["cv","dr","vr"].forEach(id=>$(id).addEventListener("input",calc));calc();
+}
+
+(()=>{const a=document.getElementById("csdl"),m=document.getElementById("csmsg");let dl=null;try{window.claude&&window.claude.use&&window.claude.use("downloads").then(d=>{dl=d}).catch(()=>{})}catch(e){}
+a.addEventListener("click",async ev=>{if(!dl)return;ev.preventDefault();try{const r=await fetch(a.getAttribute("href"));const b=new Uint8Array(await r.arrayBuffer());await dl.save({filename:"HS-Code-Cheat-Sheet.pdf",data:b});m.textContent="Saved."}catch(e){m.textContent="Download did not complete. Please try again."}})})();
+</script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HS Code Training</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F5EFE3,#1B1916);--card:light-dark(#FFFDF8,#26231F);--ink:light-dark(#2B2622,#EFE8DC);--mute:light-dark(#5E554C,#B9AFA2);--line:light-dark(#DDD3C3,#3D3832);--navy:light-dark(#1F3A5F,#9DB8DA);--navyfill:#1F3A5F;--ok:light-dark(#2E7D4F,#7BC79A);--okbg:light-dark(#E4F2E9,#1F3327);--bad:light-dark(#B0352A,#F0958A);--badbg:light-dark(#FBE9E7,#3A2220);--hunt:#4F7D3A;--dig:#B7832F;--chem:#1F7A7A;--craft:#A65A3A;--metal:#4A6178;--cult:#6B4C7A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Lexend,Inter,sans-serif;font-weight:500;line-height:1.2;margin:0}
+a{color:var(--navy)}
+.wrap{margin:0 auto;padding:0 clamp(16px,3vw,48px)}
+button{font:inherit;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--navy);background:transparent;color:var(--navy);cursor:pointer}
+button.pri{background:var(--navyfill);color:#F5EFE3;border-color:var(--navyfill)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--dig);outline-offset:2px}
+.top{background:var(--navyfill);color:#F5EFE3;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:52px}
+.bars{display:flex;gap:2px}.bars i{width:5px;height:16px;display:block}
+.top b{font-family:Lexend,sans-serif;font-weight:500}
+.top nav{margin-left:auto;display:flex;gap:16px;font-size:14px}.top nav a{color:#D8E0EA;text-decoration:none;white-space:nowrap}@media(max-width:480px){.top b{display:none}}
+.sub{font-size:13px;color:var(--mute);padding-top:6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:minmax(220px,280px) minmax(0,1fr);gap:clamp(12px,2.5vw,32px);align-items:start;padding-top:14px;padding-bottom:14px;background:light-dark(#EEF0F3,#1F1D1A);border-bottom:1px solid var(--line)}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.author{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--navyfill);border-radius:10px;padding:10px 14px}
+.author .nm{font:600 19px Lexend,sans-serif;color:var(--navy);line-height:1.2}
+.wm-pn{font-size:.53em;font-weight:600;letter-spacing:1px;color:inherit;vertical-align:baseline}
+.author .rl{font-size:13px;color:var(--mute);margin:2px 0 4px}
+.author a{font-size:14px;font-weight:500;text-decoration:none}
+.hero h1{font-size:clamp(22px,2.4vw,30px);color:var(--navy)}
+.hero p{margin:6px 0 10px;color:var(--mute)}
+.prog{display:flex;align-items:center;gap:10px;font-size:14px}.bar{flex:1;max-width:320px;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--chem);transition:width .4s}
+.reset{min-height:32px;padding:0 10px;font-size:13px}
+main{padding-top:18px;padding-bottom:10px}
+.part{margin:0 0 26px}.part>h2{font-size:21px;color:var(--navy);display:flex;align-items:center;gap:8px}.part>p{margin:4px 0 12px;color:var(--mute)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.mod{display:flex;align-items:center;gap:10px;text-align:left;min-height:64px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--ink)}
+.mod>i{font-size:24px;color:var(--c)}.mod b{display:block;font-weight:500}.mod small{color:var(--mute);font-size:13px}.mod span{flex:1}
+.mod.done{border-color:var(--ok)}.mod .tk{color:var(--ok);font-size:20px}
+.mod[aria-expanded=true]{border:2px solid var(--navy)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:12px}
+.panel h3{font-size:18px;margin-bottom:8px}
+.recap{margin:0 0 14px;padding-left:20px}.recap li{margin:3px 0}
+.q{border-top:1px solid var(--line);padding:12px 0 4px}.q p{margin:0 0 8px;font-weight:500}
+.op{display:flex;flex-wrap:wrap;gap:8px}.op button{min-height:40px;text-align:left;color:var(--ink);border-color:var(--line);background:var(--bg)}
+.op button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}.op button.no{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.op button:disabled{cursor:default}
+.ex{margin:8px 0 0;font-size:14px;padding:8px 10px;border-radius:8px;background:var(--bg);border-left:4px solid var(--ok)}
+.ex.no{border-left-color:var(--bad)}
+.score{margin-top:12px;font-weight:500}
+.item{display:flex;align-items:center;gap:12px;font:500 18px Lexend,sans-serif;margin-bottom:10px}.item i{font-size:30px;color:var(--navy)}
+.steps{font-size:13px;color:var(--mute);margin-bottom:6px}
+.path{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}.path span{padding:3px 10px;border-radius:999px;color:#fff;font-size:13px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.big{font:600 clamp(28px,4vw,40px) Lexend,sans-serif}
+.res.pass{color:var(--ok)}.res.fail{color:var(--bad)}
+footer{margin-top:24px;border-top:1px solid var(--line);background:var(--card);font-size:14px;color:var(--mute)}
+footer .wrap{padding-top:18px;padding-bottom:28px}footer p{margin:0 0 6px}footer .own{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="bars" aria-hidden="true"><i style="background:var(--hunt)"></i><i style="background:var(--dig)"></i><i style="background:var(--chem)"></i><i style="background:var(--craft)"></i><i style="background:var(--metal)"></i><i style="background:var(--cult)"></i></span>
+<b>HS Code Training</b>
+<nav><a href="index.html">Back to the guide</a><a href="https://mogunhan-cyber.github.io/mohan-ekanathan/">Home</a></nav>
+</div></header>
+<div class="wrap sub">Test yourself on the Harmonized System · Last updated Dec 2026</div>
+
+<div class="hero wrap">
+<aside class="author">
+<div class="nm">Mohan Ekanathan <span class="wm-pn">CMILT</span></div>
+<div class="rl">Logistics &amp; Supply Chain Professional</div>
+<a href="https://www.linkedin.com/in/mohanekanathan/">LinkedIn <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+</aside>
+<div>
+<h1>HS Code Training</h1>
+<p>Six short modules, practice classifying everyday goods, then a final test. Your progress stays on this device.</p>
+<div class="prog"><span id="pt">0 of 6 modules done</span><div class="bar"><i id="pb" style="width:0"></i></div><button class="reset" id="reset" type="button">Reset</button></div>
+</div>
+</div>
+
+<main class="wrap">
+<section class="part">
+<h2><i class="ti ti-book-2" aria-hidden="true"></i>Part 1 · Modules</h2>
+<p>Read the one-minute recap, then answer the questions. Each answer is explained.</p>
+<div class="mods" id="mods"></div>
+<div id="mp"></div>
+</section>
+
+<section class="part">
+<h2><i class="ti ti-hand-finger" aria-hidden="true"></i>Part 2 · Practice classifying</h2>
+<p>Pick the Section, then the Chapter. The correct path is shown after each item.</p>
+<div class="panel" id="pr"></div>
+</section>
+
+<section class="part">
+<h2><i class="ti ti-clipboard-check" aria-hidden="true"></i>Part 3 · Final test</h2>
+<p>15 questions from all modules. Pass mark 70%. You can retry as many times as you like.</p>
+<div class="panel" id="ft"></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p>Based on the structure of the WCO Harmonized System (HS 2022). Questions written in plain words for learning.</p>
+<p>For learning only, not for classification decisions. Always confirm codes in the importing country's official tariff.</p>
+<p class="own">© 2026 Mohan Ekanathan. All rights reserved.</p>
+<p>Independent project. Not affiliated with the WCO or any company. Icons: Tabler Icons (MIT licence).</p>
+</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const M=[
+{t:"What HS is",s:"Purpose, owner, the shared 6 digits",i:"world",c:"#4F7D3A",r:["The Harmonized System (HS) is a shared list that gives every traded good a number.","It is looked after by the World Customs Organization (WCO) and came into use in 1988.","The first 6 digits are the same in almost every country. Countries add their own digits after that.","Customs uses it to set duty rates, collect trade statistics and apply rules of origin."],
+q:[["Which organisation looks after the HS?",["World Trade Organization","World Customs Organization","United Nations","World Bank"],1,"The WCO maintains the HS and updates it in new editions."],
+["How many digits of an HS code are shared worldwide?",["4","6","8","10"],1,"The first 6 digits are shared. Countries add their own digits after them."],
+["In which year did the HS first come into use?",["1950","1988","2000","2022"],1,"The HS came into use on 1 January 1988. 2022 is the latest edition, not the first."],
+["Which of these is NOT a normal use of HS codes?",["Setting duty rates","Trade statistics","Rules of origin","Setting exchange rates"],3,"Exchange rates have nothing to do with the HS. The other three all rely on it."]]},
+{t:"How the code is built",s:"Sections, Chapters, headings",i:"hierarchy",c:"#1F7A7A",r:["21 Sections group goods into families, from live animals to works of art.","Each Section holds Chapters (2 digits), each Chapter holds headings (4 digits), and each heading holds subheadings (6 digits).","The order follows degree of manufacture: raw goods first, more processed goods later.","Chapter 77 is kept empty for future use. Chapters 98 and 99 are left for each country's own use."],
+q:[["How many Sections does the HS have?",["12","21","97","99"],1,"There are 21 Sections, numbered I to XXI."],
+["In the code 0901.21, which part is the heading?",["09","0901","0901.21","21"],1,"09 is the Chapter, 0901 the heading and 0901.21 the subheading."],
+["What is Chapter 77 used for?",["Aluminium","Nothing: it is kept empty for future use","Each country's own use","Recycled goods"],1,"Chapter 77 is reserved and holds no goods."],
+["How is the HS generally ordered?",["Alphabetically","By price","From raw goods to more processed goods","By country of origin"],2,"The HS follows degree of manufacture, from raw and natural to processed and complex."],
+["Chapters 98 and 99 are…",["Shared by all countries","Left for each country's own use","For dangerous goods","Deleted in 2022"],1,"The shared HS stops at Chapter 97. Chapters 98 and 99 are free for national use."]]},
+{t:"The six classification rules",s:"How customs picks one code",i:"list-numbers",c:"#B7832F",r:["Rule 1: classify by the words of the headings and the Section and Chapter notes. Titles are only a guide.","Rule 2: an unfinished or unassembled item is classified like the finished item if it already has its essential character.","Rule 3: if two headings fit, take the most specific one, then the one giving the essential character, then the last one in number order.","Rule 4: goods that fit nowhere go with the goods they are most like.","Rule 5: fitted cases and normal packing go with the goods they hold.","Rule 6: the same rules apply when choosing between subheadings."],
+q:[["Which rule is applied first?",["The most specific heading","The words of the headings and the notes","The last heading in number order","The goods they are most like"],1,"Rule 1 always comes first. Later rules are only used when Rule 1 does not settle it."],
+["Section and Chapter titles are…",["Legally binding","Only a guide","Used for duty rates","Set by each country"],1,"Titles help you find your way. The headings and notes decide the code."],
+["A bicycle arrives flat-packed and unassembled. How is it classified?",["As separate parts","As a complete bicycle","As a toy","As scrap metal"],1,"Rule 2: unassembled goods are classified as the finished article."],
+["Two headings fit equally and neither gives the essential character. Which one wins?",["The first in number order","The last in number order","The cheaper one","Customs decides freely"],1,"Rule 3, last step: take the heading that comes last in number order."],
+["A camera is sold in its own fitted case. How is the case classified?",["As a bag","With the camera","As plastic","As leather"],1,"Rule 5: fitted cases sold with the goods go with the goods."]]},
+{t:"Rules of origin",s:"Where goods count as made",i:"map-pin",c:"#A65A3A",r:["Origin is the country where goods count as made, not the country they were shipped from.","Goods grown, mined or born in one country are wholly obtained there.","When several countries are involved, origin goes to the country of the last substantial processing.","Common tests: a change of HS heading or Chapter (tariff shift), a minimum share of local value, or a named process.","Simple work such as repacking, labelling or sorting does not usually give origin."],
+q:[["Origin means…",["The port of loading","The country where goods count as made","The seller's country","The currency of the invoice"],1,"Origin is about where goods are made, not where they ship from."],
+["A tariff shift test checks whether…",["The duty rate has changed","The HS heading or Chapter changed after processing","The goods changed ship","The price went up"],1,"If processing moves the goods to a new heading or Chapter, the test is met."],
+["Which usually does NOT give a new origin?",["Turning cotton fibre into fabric","Repacking goods into smaller boxes","Turning steel sheet into car parts","Roasting raw coffee"],1,"Simple operations like repacking are normally too minor to give origin."],
+["A value-added rule asks for…",["A minimum share of local value","A minimum weight","A licence","A certain shipping line"],0,"Enough of the value must be added in the country claiming origin."]]},
+{t:"Customs valuation",s:"The value duty is based on",i:"receipt",c:"#4A6178",r:["Customs value is the value on which duty is charged.","The main method is the transaction value: the price actually paid or payable for the goods.","Some costs are added, such as royalties and licence fees linked to the goods, and assists supplied by the buyer.","Countries apply either a CIF basis (cost, insurance and freight) or an FOB basis.","If transaction value cannot be used, the other methods are tried in a set order."],
+q:[["What is the main valuation method?",["Transaction value","Market value at destination","Insurance value","Replacement value"],0,"Transaction value, the price actually paid or payable, is used whenever possible."],
+["Which cost is usually added to the price?",["Royalties linked to the goods","The buyer's own advertising","Duty paid in the importing country","The buyer's office rent"],0,"Royalties and licence fees tied to the goods are added. The buyer's own costs are not."],
+["When transaction value cannot be used, the other methods are…",["Chosen freely","Applied in a set order","Skipped","Agreed with the seller"],1,"The fallback methods follow a fixed order."],
+["A CIF basis includes…",["Only the factory price","Cost, insurance and freight to the import point","Duty and local tax","Inland delivery to the buyer"],1,"CIF adds insurance and freight up to the point of import."]]},
+{t:"Duty",s:"From code to amount payable",i:"calculator",c:"#6B4C7A",r:["The HS code points to a duty rate in the importing country's tariff.","Ad valorem duty is a percentage of the customs value.","Specific duty is a fixed amount per unit, such as per kilogram or per litre.","A wrong code can mean the wrong duty, penalties and delays."],
+q:[["Ad valorem duty is…",["A fixed amount per kg","A percentage of the customs value","A flat fee per shipment","A tax on profits"],1,"Ad valorem means by value: a percentage of the customs value."],
+["Customs value 10,000 and a duty rate of 5%. What is the duty?",["50","500","5,000","10,500"],1,"10,000 × 5% = 500."],
+["A duty of 2 per kilogram is…",["Ad valorem","Specific","Anti-dumping","Exempt"],1,"A fixed amount per unit is a specific duty."],
+["What can a wrong HS code lead to?",["Wrong duty","Penalties","Delays","All of these"],3,"A wrong code can affect duty, bring penalties and hold up clearance."]]}];
+const SN=["Live animals","Plants and crops","Fats and oils","Prepared food, drinks, tobacco","Minerals and fuels","Chemicals","Plastics and rubber","Hides, leather, travel goods","Wood, cork, basketware","Paper and printed matter","Textiles and clothing","Footwear, headgear, umbrellas","Stone, ceramics, glass","Precious stones and metals","Base metals","Machinery and electrical","Vehicles, aircraft, ships","Instruments, clocks, music","Arms and ammunition","Miscellaneous manufactured","Art and antiques"];
+const RN=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX","XXI"];
+const PR=[["Roasted coffee beans","coffee",2,[9,"Coffee, tea and spices"],[[7,"Vegetables"],[8,"Fruit and nuts"],[10,"Cereals"]]],
+["Knitted cotton T-shirt","shirt",11,[61,"Knitted clothing"],[[52,"Cotton"],[62,"Woven clothing"],[63,"Other textile articles"]]],
+["Smartphone","device-mobile",16,[85,"Electrical machinery"],[[84,"Machinery"],[85,"Electrical machinery"],[84,"Machinery"]]],
+["Electric car","car",17,[87,"Road vehicles"],[[86,"Railway equipment"],[88,"Aircraft"],[89,"Ships and boats"]]],
+["Leather handbag","briefcase",8,[42,"Leather goods and bags"],[[41,"Leather"],[43,"Furskins"],[64,"Footwear"]]],
+["Seamless steel pipe","tool",15,[73,"Articles of iron or steel"],[[72,"Iron and steel"],[74,"Copper"],[76,"Aluminium"]]],
+["Wooden office desk","desk",20,[94,"Furniture and lighting"],[[44,"Wood"],[95,"Toys and games"],[96,"Miscellaneous articles"]]],
+["Original oil painting","palette",21,[97,"Works of art and antiques"],[[49,"Printed matter"],[95,"Toys and games"],[96,"Miscellaneous articles"]]]];
+PR[2][4]=[[84,"Machinery"],[90,"Instruments"],[95,"Toys and games"]];
+const SCOL=["#4F7D3A","#8A9A2F","#C08A2E","#B5532F","#7A5C45","#1F7A7A","#2F6FA8","#8B4A2B","#5E7F3A","#6B5FA0","#B0456A","#3F5B7A","#2E8F86","#A67C1E","#5D6B78","#1F3A5F","#C0392B","#6B4C7A","#3B4A3F","#D07A2C","#8E3B5F"];
+let done=[];try{done=JSON.parse(localStorage.getItem("hsTrainDone")||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem("hsTrainDone",JSON.stringify(done))}catch(e){}};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function prog(){$("pt").textContent=`${done.length} of 6 modules done`;$("pb").style.width=(done.length/6*100)+"%";drawMods()}
+let open=-1;
+function drawMods(){$("mods").innerHTML=M.map((m,i)=>`<button class="mod${done.includes(i)?" done":""}" style="--c:${m.c}" data-m="${i}" aria-expanded="${open===i}"><i class="ti ti-${m.i}" aria-hidden="true"></i><span><b>${i+1}. ${m.t}</b><small>${m.s}</small></span>${done.includes(i)?'<i class="ti ti-circle-check tk" aria-label="Done"></i>':""}</button>`).join("")}
+function qHtml(q,id){return `<div class="q" data-id="${id}"><p>${q[0]}</p><div class="op">${shuf(q[1].map((o,k)=>[o,k])).map(([o,k])=>`<button type="button" data-k="${k}">${o}</button>`).join("")}</div></div>`}
+function answer(b,q){const box=b.closest(".q"),k=+b.dataset.k,ok=k===q[2];box.querySelectorAll("button").forEach(x=>{x.disabled=true;if(+x.dataset.k===q[2])x.classList.add("ok")});if(!ok)b.classList.add("no");box.insertAdjacentHTML("beforeend",`<p class="ex${ok?"":" no"}">${ok?"Correct. ":"Not quite. "}${q[3]}</p>`);return ok}
+function showMod(i){open=open===i?-1:i;drawMods();if(open<0){$("mp").innerHTML="";return}const m=M[i];let got=0,n=0;
+$("mp").innerHTML=`<div class="panel"><h3>${i+1}. ${m.t}</h3><ul class="recap">${m.r.map(x=>`<li>${x}</li>`).join("")}</ul>${m.q.map((q,k)=>qHtml(q,k)).join("")}<p class="score" id="ms" aria-live="polite"></p></div>`;
+$("mp").querySelector(".panel").addEventListener("click",e=>{const b=e.target.closest(".op button");if(!b||b.disabled)return;const q=m.q[+b.closest(".q").dataset.id];n++;if(answer(b,q))got++;
+if(n===m.q.length){$("ms").textContent=`You got ${got} of ${n}. Module ${i+1} marked as done.`;if(!done.includes(i)){done.push(i);save()}prog();$("mods").querySelector(`[data-m="${i}"]`).setAttribute("aria-expanded","true")}});
+$("mp").scrollIntoView({behavior:"smooth",block:"nearest"})}
+$("mods").addEventListener("click",e=>{const b=e.target.closest(".mod");if(b)showMod(+b.dataset.m)});
+$("reset").onclick=()=>{done=[];save();open=-1;$("mp").innerHTML="";prog()};
+let pi=0,pScore=0,pStep=0,pSec=-1;
+function prDraw(){const p=PR[pi];if(pi>=PR.length){$("pr").innerHTML=`<p class="big">${pScore} / ${PR.length}</p><p>items fully correct (Section and Chapter).</p><div class="row"><button class="pri" id="prA">Practise again</button></div>`;$("prA").onclick=()=>{pi=0;pScore=0;prDraw()};return}
+const wrong=shuf(RN.map((_,k)=>k+1).filter(k=>k!==p[2])).slice(0,3),secs=shuf([p[2],...wrong]);pStep=0;pSec=-1;
+$("pr").innerHTML=`<p class="steps">Item ${pi+1} of ${PR.length} · Step 1: pick the Section</p><div class="item"><i class="ti ti-${p[1]}" aria-hidden="true"></i>${p[0]}</div><div class="op" id="po">${secs.map(s=>`<button type="button" data-s="${s}">Section ${RN[s-1]} · ${SN[s-1]}</button>`).join("")}</div><div id="pf" aria-live="polite"></div>`;
+$("po").onclick=e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const s=+b.dataset.s,ok=s===p[2];$("po").querySelectorAll("button").forEach(x=>{x.disabled=true;if(+x.dataset.s===p[2])x.classList.add("ok")});if(!ok)b.classList.add("no");pSec=ok;
+const chs=shuf([p[3],...p[4]]);$("pf").innerHTML=`<p class="ex${ok?"":" no"}">${ok?"Correct Section.":`It belongs in Section ${RN[p[2]-1]} · ${SN[p[2]-1]}.`}</p><p class="steps" style="margin-top:12px">Step 2: pick the Chapter in Section ${RN[p[2]-1]}</p><div class="op" id="pc">${chs.map(c=>`<button type="button" data-c="${c[0]}">${String(c[0]).padStart(2,"0")} · ${c[1]}</button>`).join("")}</div><div id="pg"></div>`;
+$("pc").onclick=ev=>{const c=ev.target.closest("button");if(!c||c.disabled)return;const okc=+c.dataset.c===p[3][0];$("pc").querySelectorAll("button").forEach(x=>{x.disabled=true;if(+x.dataset.c===p[3][0])x.classList.add("ok")});if(!okc)c.classList.add("no");if(okc&&pSec)pScore++;
+$("pg").innerHTML=`<div class="path"><span style="background:${SCOL[p[2]-1]}">Section ${RN[p[2]-1]}</span><i class="ti ti-arrow-right" aria-hidden="true"></i><span style="background:${SCOL[p[2]-1]}">Chapter ${String(p[3][0]).padStart(2,"0")} · ${p[3][1]}</span></div><div class="row"><button class="pri" id="pn">${pi<PR.length-1?"Next item":"See result"}</button></div>`;$("pn").onclick=()=>{pi++;prDraw()}}}}
+prDraw();
+const POOL=M.flatMap(m=>m.q);let FT=[],fi=0,fs=0;
+function ftStart(){$("ft").innerHTML=`<p>15 questions, one at a time. Score 70% or more to pass.</p><div class="row"><button class="pri" id="fs">Start the test</button></div>`;$("fs").onclick=()=>{FT=shuf(POOL).slice(0,15);fi=0;fs=0;ftQ()}}
+function ftQ(){if(fi>=FT.length){const pc=Math.round(fs/FT.length*100),ps=pc>=70;$("ft").innerHTML=`<p class="big res ${ps?"pass":"fail"}">${pc}%</p><p>${fs} of ${FT.length} correct. ${ps?"Passed. Well done.":"Not passed yet. Review the modules and try again."}</p><div class="row"><button class="pri" id="fr">Retry the test</button></div>`;$("fr").onclick=()=>{FT=shuf(POOL).slice(0,15);fi=0;fs=0;ftQ()};return}
+$("ft").innerHTML=`<p class="steps">Question ${fi+1} of ${FT.length} · Score ${fs}</p>${qHtml(FT[fi],fi)}<div id="fn"></div>`;
+$("ft").querySelector(".op").onclick=e=>{const b=e.target.closest("button");if(!b||b.disabled)return;if(answer(b,FT[fi]))fs++;$("fn").innerHTML=`<div class="row"><button class="pri" id="fx">${fi<FT.length-1?"Next question":"See result"}</button></div>`;$("fx").onclick=()=>{fi++;ftQ()}}}
+ftStart();prog();
+</script>
+</body>
+</html>

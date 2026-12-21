@@ -17,6 +17,7 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
+  section[id],header[id]{scroll-margin-top:68px}
   body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
   a{color:var(--navy-2)}
   .wrap{max-width:none;margin:0 auto;padding:0 clamp(16px,2.5vw,40px)}
@@ -526,5 +527,20 @@
 </footer>
 
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script>
+/* Land on the right section (e.g. #projects) even while photos above it are still loading */
+(function(){
+  var root=document.documentElement, timer=null, stopped=true;
+  function to(id){var el=document.getElementById(id); if(!el||stopped) return; var s=root.style.scrollBehavior; root.style.scrollBehavior='auto'; el.scrollIntoView({block:'start'}); root.style.scrollBehavior=s;}
+  function stop(){stopped=true; clearInterval(timer);}
+  function aim(id,delay){stop(); stopped=false; var n=0;
+    setTimeout(function(){ if(stopped) return; to(id); timer=setInterval(function(){to(id); if(++n>=15) stop();},200); },delay||0);}
+  ['wheel','touchstart','keydown','mousedown'].forEach(function(e){window.addEventListener(e,stop,{passive:true});});
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a) return;
+    var id=decodeURIComponent(a.getAttribute('href').slice(1)); if(id&&document.getElementById(id)) aim(id,900);});
+  var h=decodeURIComponent((location.hash||'').slice(1));
+  if(h&&document.getElementById(h)){ aim(h,0); window.addEventListener('load',function(){to(h);},{once:true}); }
+})();
+</script>
 </body>
 </html>
